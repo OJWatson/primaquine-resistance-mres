@@ -1,99 +1,40 @@
-library(hipercow)
+# Read the saved simulations, estimate one selection coefficient per run and
+# save data/processed/selection_results.rds (one row per simulation).
+
 library(dplyr)
+devtools::load_all()
 
-source("R/estimate_selection.R")
+parameter_grid <- readRDS(here::here("data", "processed", "parameter_grid.rds"))
 
-# Load the parameter grid
-parameter_grid <- readRDS("data/parameter_grid.rds")
-
-# Identify all Week 2 bundles
-bundle_names <- hipercow_bundle_list()$name
-
-bundle_names <- bundle_names[
-  startsWith(bundle_names, "week2_")
-]
-
-# Collect successful simulations from the cluster
-all_results <- list()
-
-for (bundle_name in bundle_names) {
-
-  bundle <- hipercow_bundle_load(bundle_name)
-
-  statuses <- hipercow_bundle_status(bundle)
-
-  successful_ids <- bundle$ids[statuses == "success"]
-
-  for (id in successful_ids) {
-
-    all_results[[id]] <- task_result(id)
-
-  }
-}
-
-# Collect individual results from grouped jobs
-grouped_files <- list.files(
-  "outputs/grouped_runs",
-  pattern = "\\.rds$",
+files <- list.files(
+  here::here("outputs", "simulations"),
+  pattern = "^simulation_[0-9]+\\.rds$",
   full.names = TRUE
 )
+simulations <- bind_rows(lapply(files, readRDS))
 
-grouped_results <- lapply(
-  grouped_files,
-  function(file) {
-    tryCatch(
-      readRDS(file),
-      error = function(e) NULL
-    )
-  }
-)
+missing <- setdiff(parameter_grid$simulation_id, simulations$simulation_id)
+message(length(missing), " of ", nrow(parameter_grid), " simulations missing")
 
-# Combine completed jobs and individual grouped results
-simulation_results <- bind_rows(
-  all_results,
-  grouped_results
-)
-
-# Check that some results are available
-stopifnot(nrow(simulation_results) > 0)
-
-# Remove duplicated monthly observations
-simulation_results <- simulation_results %>%
-  distinct(simulation_id, day, .keep_all = TRUE)
-
-# Calculate one selection coefficient per simulation
-selection_results <- simulation_results %>%
-  group_by(
-    simulation_id,
-    EIR,
-    target_PfPR,
-    ft,
-    SPC,
-    LPF,
-    seed,
-    fitness
-  ) %>%
+# Final frequency tells us if kelch13 was lost or fixed during follow-up
+selection_results <- simulations |>
+  group_by(simulation_id) |>
   summarise(
     initial_frequency = first(initial_frequency),
     final_frequency = kelch13[which.max(day)],
     selection_coefficient = estimate_selection(day, kelch13),
+    mean_PfPR = mean(PfPR),
     .groups = "drop"
-  ) %>%
+  ) |>
+  mutate(outcome = case_when(
+    final_frequency == 0 ~ "lost",
+    final_frequency == 1 ~ "fixed",
+    .default = "segregating"
+  )) |>
+  left_join(parameter_grid, by = "simulation_id") |>
   arrange(simulation_id)
 
-# Check for duplicate simulation IDs
 stopifnot(!anyDuplicated(selection_results$simulation_id))
+print(count(selection_results, outcome))
 
-# Save the selection coefficient results
-saveRDS(
-  selection_results,
-  "data/selection_results.rds"
-)
-
-# Report progress
-cat(
-  "Collected", nrow(selection_results),
-  "of", nrow(parameter_grid), "simulations\n"
-)
-
-print(selection_results, width = Inf)
+saveRDS(selection_results, here::here("data", "processed", "selection_results.rds"))

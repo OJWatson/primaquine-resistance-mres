@@ -8,3 +8,4 @@
 ^figures$
 ^hipercow$
 ^\.github$
+^pkgdepends\.txt$
