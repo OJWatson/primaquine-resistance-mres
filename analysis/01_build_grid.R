@@ -1,5 +1,10 @@
+devtools::load_all()
+library(dplyr)
+
 # Load calibrated EIR values
-eir_calibration <- readRDS("data/eir_calibration.rds")
+eir_calibration <- readRDS(
+  here::here("data", "processed", "eir_calibration.rds")
+)
 
 # Define parameter values
 eir_values <- eir_calibration$EIR
@@ -36,12 +41,46 @@ parameter_grid$target_PfPR <- eir_calibration$target_PfPR[
 # Give each simulation a unique ID
 parameter_grid$simulation_id <- seq_len(nrow(parameter_grid))
 
-# Check the number of simulations
-stopifnot(nrow(parameter_grid) == 9000)
-
-# Save the parameter grid
-saveRDS(
-  parameter_grid,
-  "data/parameter_grid.rds"
+# Check the parameter grid
+stopifnot(
+  nrow(parameter_grid) == 9000,
+  !anyDuplicated(parameter_grid$simulation_id)
 )
 
+# Save the parameter grid only if consistent with existing grid
+grid_path <- here::here("data", "processed", "parameter_grid.rds")
+
+if (file.exists(grid_path)) {
+  existing_grid <- readRDS(grid_path)
+
+  stopifnot(identical(existing_grid, parameter_grid))
+}
+
+saveRDS(parameter_grid, grid_path)
+
+# Group simulations by parameter combination
+grouped_grid <- parameter_grid %>%
+  group_by(EIR, ft, spc, lpf) %>%
+  mutate(group_id = cur_group_id()) %>%
+  ungroup()
+
+# Check that there are 900 groups with 10 replicates each
+stopifnot(
+  n_distinct(grouped_grid$group_id) == 900,
+  all(table(grouped_grid$group_id) == 10)
+)
+
+# Define grouped grid output path
+grouped_grid_path <- here::here(
+  "data", "processed", "grouped_grid.rds"
+)
+
+# Protect existing group assignments
+if (file.exists(grouped_grid_path)) {
+  existing_grouped_grid <- readRDS(grouped_grid_path)
+
+  stopifnot(identical(existing_grouped_grid, grouped_grid))
+}
+
+# Save grouped parameter grid
+saveRDS(grouped_grid, grouped_grid_path)

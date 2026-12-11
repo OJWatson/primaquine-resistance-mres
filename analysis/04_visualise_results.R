@@ -1,8 +1,12 @@
+devtools::load_all()
+
 library(dplyr)
 library(ggplot2)
 
-# Load selection coefficient results from Script 03
-selection_results <- readRDS("data/selection_results.rds")
+# Load revised selection coefficient results from Script 03
+selection_results <- readRDS(
+  here::here("data", "processed", "selection_results_revised.rds")
+)
 
 # Calculate mean selection coefficient across replicates
 plot_data <- selection_results %>%
@@ -18,8 +22,14 @@ plot_data <- selection_results %>%
 # Check the aggregated results
 head(plot_data)
 
-# Figure 1: Selection across epidemiological settings
+# Create figures directory if needed
+dir.create(
+  here::here("figures"),
+  showWarnings = FALSE,
+  recursive = TRUE
+)
 
+# Figure 1: Selection across epidemiological settings
 heatmap1 <- ggplot(
   plot_data,
   aes(
@@ -51,8 +61,15 @@ heatmap1 <- ggplot(
 
 print(heatmap1)
 
-# Figure 2: Selection across resistance phenotypes
+ggsave(
+  here::here("figures", "selection_epidemiological_settings.png"),
+  plot = heatmap1,
+  width = 14,
+  height = 10,
+  dpi = 300
+)
 
+# Figure 2: Selection across resistance phenotypes
 heatmap2 <- ggplot(
   plot_data,
   aes(
@@ -86,3 +103,10 @@ heatmap2 <- ggplot(
 
 print(heatmap2)
 
+ggsave(
+  here::here("figures", "selection_resistance_phenotypes.png"),
+  plot = heatmap2,
+  width = 14,
+  height = 10,
+  dpi = 300
+)

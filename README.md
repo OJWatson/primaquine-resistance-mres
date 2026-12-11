@@ -1,184 +1,198 @@
-# Research compendium template
+# Primaquine and Malaria Drug Resistance
 
-A starting point for an R research project. It's laid out like an R package
-(think "R package but for an analysis") so that your functions, data, scripts
-and figures each have one obvious home, and anyone (including you in six
-months) can rerun the whole thing from start to finish.
+## Project overview
 
-It's a lighter version of the ideas in [rrrpkg](https://github.com/ropensci/rrrpkg)
-and [rrtools](https://github.com/benmarwick/rrtools). You don't write your
-report in here - that can live in Google Docs or wherever you like. This repo
-is for the code and data that make your results and figures.
+A modelling study to assess the potential for single-low-dose primaquine to prevent the spread of drug-resistant malaria parasites.
 
-## Getting started
+This project forms part of my MRes in Biomedical Research (Epidemiology, Evolution and Control of Infectious Diseases) at Imperial College London.
 
-1. Click the green **Use this template** button at the top of this page and
-   choose **Create a new repository**. Give it a short name for your project
-   (e.g. `resistance-selection`) and put it under your own GitHub account.
-2. Get it onto your computer. In RStudio: *File > New Project > Version
-   Control > Git*, and paste in your new repo's URL. Or from a terminal:
+**Author:** Ruby Saville  
+**Academic year:** 2026–2027
 
-   ```
-   git clone https://github.com/<your-username>/<your-repo>.git
-   ```
+## Research aims
 
-3. Open the `.Rproj` file, so RStudio starts in the right folder.
-4. Install the packages the project needs (listed in `DESCRIPTION`):
+- Investigate how epidemiological settings and resistance phenotypes influence selection for artemisinin-resistant *Plasmodium falciparum*.
+- Identify parameter combinations that reproduce plausible rates of resistance spread.
+- Assess the potential for single-low-dose primaquine to reduce the spread of artemisinin resistance when administered alongside artemisinin-based combination therapies (ACTs).
 
-   ```r
-   install.packages(c("remotes", "devtools"))
-   remotes::install_deps()
-   ```
+## Modelling approach
 
-5. Make it yours:
-   - rename `compendium.Rproj` to `<your-repo>.Rproj`
-   - in `DESCRIPTION`, change `Package:` to your project name (letters,
-     numbers and dots only, no dashes or spaces), and update the `Title`,
-     author and `Description`
-   - put your name in `LICENSE` and `LICENSE.md`
-   - rewrite this README to say what your project is about
-6. Run the four example scripts in `analysis/` in order to check everything
-   works. You should end up with `figures/example_plot.png`. Then delete the
-   examples and start on your own.
+Simulations are conducted using [magenta](https://github.com/OJWatson/magenta), an individual-based model of malaria transmission and parasite genetics.
 
-## Layout
+The initial parameter sweep investigates the relationship between epidemiological settings, resistance phenotypes and selection for artemisinin resistance.
 
-```
+### Parameter sweep
+
+| Parameter | Values |
+|---|---|
+| Target PfPR2–10 | 5%, 16%, 27%, 38%, 49%, 60% |
+| Treatment coverage (ft) | 0.2–0.7, increments of 0.1 |
+| Slow parasite clearance (SPC) | 5, 10, 15, 20, 25 days |
+| Late parasitological failure parameter (LPF) | 1.0–0.6, increments of 0.1 |
+| Relative fitness | 0.99 |
+| Population size | 50,000 |
+| Initial resistance allele frequency | 0.05 (nominal starting frequency) |
+| Burn-in period | 2 years |
+| Follow-up period | 10 years |
+| Replicates per parameter combination | 10 |
+
+The parameter sweep consists of 900 unique parameter combinations, each with 10 stochastic replicates, giving a total of 9,000 simulations.
+
+EIR values are calibrated against target microscopy-detectable malaria prevalence in children aged 2–10 years at a reference treatment coverage of 45%.
+
+Resistance is selectively neutral during the burn-in period, with resistance-associated effects enabled during follow-up.
+
+### Selection coefficient
+
+The selection coefficient is estimated by fitting a linear regression to the logit-transformed resistance allele frequency against time in years.
+
+Where fixation or loss occurs, the regression is restricted to observations before the first occurrence of either boundary. Simulation outcomes and the number of observations used to estimate selection are recorded separately.
+
+## Repository structure
+
+```text
 .
-├── DESCRIPTION        # project name and the packages it needs
-├── R/                 # your functions
-├── analysis/          # numbered scripts, run in order
-│   ├── 01_setup.R     # read raw data, tidy it, save to data/processed/
-│   ├── 02_run.R       # run the model, save results to outputs/
-│   ├── 03_collect.R   # read the saved results back in and combine them
-│   └── 04_plots.R     # make figures, save to figures/
+├── DESCRIPTION
+├── NAMESPACE
+├── README.md
+├── R/
+│   ├── calibration.R
+│   ├── create_custom_drug.R
+│   ├── drug_list_create_fixed.R
+│   ├── estimate_selection.R
+│   ├── run_simulation.R
+│   └── run_simulation_group.R
+├── analysis/
+│   ├── 00_calibrate_eir.R
+│   ├── 01_build_grid.R
+│   ├── 02_submit_cluster.R
+│   ├── 03_collect_results.R
+│   ├── 04_visualise_results.R
+│   ├── benchmark.R
+│   └── archive/
 ├── data/
-│   ├── raw/           # data as you got it - never edit by hand
-│   └── processed/     # data made by your scripts
-├── outputs/           # model results (not uploaded to GitHub)
-└── figures/           # figures for your report
+│   └── processed/
+├── outputs/
+│   ├── grouped_runs/
+│   └── benchmark/
+└── figures/
 ```
 
-## How to work
+Reusable functions are stored in `R/`, while numbered analysis scripts define the main modelling workflow.
 
-**Raw data is read-only.** Put data exactly as you received it in `data/raw/`
-and don't touch it again. Any cleaning or fixing happens in code (e.g.
-`01_setup.R`), which saves a tidied copy to `data/processed/`. That way
-there's a record of every change.
+Preliminary SPC pilot scripts are retained in `analysis/archive/` for historical reference.
 
-**Scripts are numbered and run in order.** Each script reads what the earlier
-ones saved and saves what the later ones need. If `03_collect.R` needs a file
-made by `02_run.R`, the numbering tells you (and anyone else) to run `02`
-first. Add new scripts with the next number up.
+## Installation
 
-**Save slow results to file.** If something takes more than a minute or so to
-run, save the result with `saveRDS()` and read it back in later with
-`readRDS()`, rather than rerunning it every time you want to change a plot.
-Results go in `outputs/`, which is in `.gitignore` because model outputs can
-get big. Anything in `outputs/` should be possible to recreate by rerunning
-the scripts.
+Clone the repository and open the RStudio project file.
 
-**Use `here::here()` for file paths**, e.g.
-`here::here("data", "raw", "my_data.csv")`. It always starts from the top of
-the project, so scripts work whatever folder you run them from, on any
-computer.
+Install the required packages:
 
-**Turn repeated code into functions.** If you copy and paste the same chunk of
-code twice, make it a function and put it in a file in `R/`. There's one tiny
-example in `R/logistic_growth.R`.
+```r
+install.packages(c("remotes", "devtools"))
 
-## Loading your functions
+install.packages(
+  "hipercow",
+  repos = c(
+    "https://mrc-ide.r-universe.dev",
+    "https://cloud.r-project.org"
+  )
+)
 
-At the top of each script:
+remotes::install_deps(upgrade = "never")
+```
+
+The project dependencies are listed in `DESCRIPTION`.
+
+The parameter sweep was conducted using magenta version 1.3.8 and R version 4.4.1 on the DIDE Windows cluster. Check package versions before reproducing the simulations, as installing dependencies may retrieve newer versions.
+
+Project functions can be loaded using:
 
 ```r
 devtools::load_all()
 ```
 
-This loads every function in `R/` (and is what the example scripts do). In
-RStudio the shortcut is Ctrl/Cmd + Shift + L. If you'd rather not use
-devtools, `source()` each file instead:
+## Reproducing the analysis
+
+### 1. Calibrate EIR
 
 ```r
-invisible(lapply(list.files(here::here("R"), full.names = TRUE), source))
+source("analysis/00_calibrate_eir.R")
 ```
 
-## Packages
+Calculates EIR values corresponding to the six target prevalence levels and generates the EIR–prevalence calibration figure.
 
-`DESCRIPTION` is where the project's packages are listed. It isn't a package
-you need to build or install, it's just a tidy list so that
-`remotes::install_deps()` can install everything in one go. When you start
-using a new package, add it under `Imports:` (`usethis::use_package("dplyr")`
-does this for you). If a package isn't on CRAN, add a `Remotes:` line, e.g.
-`Remotes: github-username/packagename`.
+### 2. Generate the parameter grid
 
-## Git habits
+```r
+source("analysis/01_build_grid.R")
+```
 
-- **Commit little and often.** Every time something works, or you finish a
-  small piece, commit it. Small commits are much easier to undo than big ones.
-- **Write a short message saying what changed**, e.g. "add function to
-  simulate drug use" or "fix units in prevalence plot". Future you will thank
-  you.
-- **Push at the end of each day** so your work is backed up on GitHub (and
-  your supervisor can see it).
-- **Pull before you start** if you work on more than one computer.
-- **Don't commit big files** (more than a few MB). Put big outputs in
-  `outputs/` and keep them out of git. If raw data is big or can't be shared,
-  keep it out of git too and say in this README where to get it.
+Creates the 9,000-simulation parameter grid and assigns simulations to 900 groups.
 
-In RStudio, the *Git* tab has buttons for all of this (Commit, Push, Pull).
-[Happy Git and GitHub for the useR](https://happygitwithr.com) is a good guide
-if you get stuck.
+Fixed random seeds and unique simulation IDs ensure consistency across submissions.
 
-## Running jobs on the DIDE cluster (optional)
+### 3. Run the parameter sweep
 
-If you need to run lots of slow model runs (e.g. a big parameter sweep), you
-can send them to the DIDE cluster with
-[hipercow](https://mrc-ide.github.io/hipercow/). Read the
-[hipercow docs](https://mrc-ide.github.io/hipercow/articles/hipercow.html) and
-the [DIDE cluster guide](https://mrc-ide.github.io/hipercow/articles/dide-cluster.html)
-first. In short:
+```r
+source("analysis/02_submit_cluster.R")
+```
 
-1. You need a DIDE account, to be on the DIDE network (or ZScaler), and your
-   project folder must be on a network share the cluster can see (e.g. a
-   mapped drive, not your laptop's own disk).
-2. Install hipercow:
+Prepares incomplete simulation groups and configures the hipercow environment.
 
-   ```r
-   install.packages(
-     "hipercow",
-     repos = c("https://mrc-ide.r-universe.dev", "https://cloud.r-project.org"))
-   ```
+Simulations are submitted to the Imperial College London DIDE cluster using [hipercow](https://mrc-ide.github.io/hipercow/).
 
-3. Set it up once per project, from the top of the project:
+Each cluster job corresponds to one parameter combination and runs its outstanding stochastic replicates. Existing simulation files are validated and skipped to avoid unnecessary computation.
 
-   ```r
-   library(hipercow)
-   hipercow_init(driver = "dide-windows")
+Before enabling the bulk submission command, ensure that:
 
-   # tell the cluster which packages to install: list them, one per line, in
-   # a file called pkgdepends.txt at the top of the project, then
-   hipercow_provision()
+- The DIDE cluster environment has been initialised and provisioned with the required packages.
+- A test job has completed successfully.
+- No overlapping simulation jobs are running or queued.
 
-   # make your functions in R/ available to cluster jobs
-   hipercow_environment_create(sources = list.files("R", full.names = TRUE))
-   ```
+The submission command is intentionally commented out in the analysis script to prevent accidental duplicate submissions.
 
-4. Send off one job per row of a parameter table, wait, then collect them:
+Further information on cluster configuration is available in the [DIDE cluster guide](https://mrc-ide.github.io/hipercow/articles/dide-cluster.html).
 
-   ```r
-   pars <- expand.grid(r = c(0.2, 0.25, 0.3), p0 = c(0.03, 0.05))
-   b <- task_create_bulk_expr(logistic_growth(seq(0, 20, by = 0.5), r, p0), pars)
-   hipercow_bundle_status(b)
-   hipercow_bundle_wait(b)
-   res <- hipercow_bundle_result(b)
-   saveRDS(res, here::here("outputs", "cluster_results.rds"))
-   ```
+### 4. Collect simulation results
 
-hipercow's working files go in a `hipercow/` folder, which is already in
-`.gitignore`.
+```r
+source("analysis/03_collect_results.R")
+```
+
+Reads individual simulation outputs, validates recorded parameters against the original grid, estimates selection coefficients and generates a combined results table.
+
+Missing simulation IDs and invalid simulation files are reported separately.
+
+For large datasets, collection may be more efficient when performed on the cluster rather than across a shared network drive.
+
+### 5. Visualise results
+
+```r
+source("analysis/04_visualise_results.R")
+```
+
+Generates heatmaps showing mean selection coefficients across epidemiological settings and resistance phenotypes.
+
+Figures are displayed in RStudio and saved automatically to `figures/`.
+
+## Data and outputs
+
+Generated parameter grids and aggregated selection coefficient results are stored in `data/processed/`.
+
+Individual simulation trajectories are stored in `outputs/grouped_runs/`, with one RDS file per simulation.
+
+Benchmark results are stored in `outputs/benchmark/`.
+
+Individual simulation outputs and hipercow working files are excluded from Git version control because of their size.
+
+## Project status
+
+- EIR calibration and parameter grid generation completed.
+- Initial resistance parameter sweep in progress.
+- Selection coefficient estimation and visualisation implemented.
+- Primaquine parameterisation and intervention modelling planned.
 
 ## Licence
 
-Code is under the [MIT licence](LICENSE.md). Change the name in `LICENSE` and
-`LICENSE.md` to your own.
+Code is provided under the [MIT licence](LICENSE.md).

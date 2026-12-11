@@ -1,8 +1,3 @@
-library(magenta)
-
-source("R/create_custom_drug.R")
-source("R/drug_list_create_fixed.R")
-
 run_simulation <- function(
     EIR,
     ft,

@@ -1,6 +1,6 @@
-library(magenta)
-source("R/run_simulation.R")
+devtools::load_all()
 
+# Benchmark a single simulation
 benchmark_time <- system.time({
   benchmark_run <- run_simulation(
     EIR = 7.8846352,
@@ -15,6 +15,23 @@ benchmark_time <- system.time({
   )
 })
 
+# Display simulation runtime
 print(benchmark_time)
-saveRDS(benchmark_run, "data/benchmark_run.rds")
-saveRDS(benchmark_time, "data/benchmark_time.rds")
+
+# Create benchmark output directory
+dir.create(
+  here::here("outputs", "benchmark"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
+# Save benchmark results
+saveRDS(
+  benchmark_run,
+  here::here("outputs", "benchmark", "benchmark_run.rds")
+)
+
+saveRDS(
+  benchmark_time,
+  here::here("outputs", "benchmark", "benchmark_time.rds")
+)
