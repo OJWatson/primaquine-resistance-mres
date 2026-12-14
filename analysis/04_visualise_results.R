@@ -1,28 +1,36 @@
-devtools::load_all()
-
 library(dplyr)
 library(ggplot2)
 
-# Load revised selection coefficient results from Script 03
+# Load validated selection coefficients
 selection_results <- readRDS(
-  here::here("data", "processed", "selection_results_revised.rds")
+  here::here(
+    "data", "processed",
+    "selection_results_corrected.rds"
+  )
 )
 
-# Calculate mean selection coefficient across replicates
+# Calculate mean selection across replicates
 plot_data <- selection_results %>%
   group_by(EIR, target_PfPR, ft, SPC, LPF) %>%
   summarise(
-    mean_s = mean(selection_coefficient, na.rm = TRUE),
-    sd_s = sd(selection_coefficient, na.rm = TRUE),
+    mean_s = mean(selection_coefficient),
+    sd_s = sd(selection_coefficient),
     n_replicates = n(),
     n_valid = sum(is.finite(selection_coefficient)),
     .groups = "drop"
   )
 
-# Check the aggregated results
-head(plot_data)
+# Validate aggregated data
+stopifnot(
+  nrow(plot_data) == 900,
+  all(plot_data$n_replicates == 10),
+  all(plot_data$n_valid == 10)
+)
 
-# Create figures directory if needed
+# Use consistent colour limits across both heatmaps
+selection_limits <- range(c(plot_data$mean_s, 0))
+
+# Create figures directory
 dir.create(
   here::here("figures"),
   showWarnings = FALSE,
@@ -45,6 +53,7 @@ heatmap1 <- ggplot(
     mid = "white",
     high = "red",
     midpoint = 0,
+    limits = selection_limits,
     na.value = "grey80"
   ) +
   labs(
@@ -62,7 +71,10 @@ heatmap1 <- ggplot(
 print(heatmap1)
 
 ggsave(
-  here::here("figures", "selection_epidemiological_settings.png"),
+  here::here(
+    "figures",
+    "selection_epidemiological_settings.png"
+  ),
   plot = heatmap1,
   width = 14,
   height = 10,
@@ -87,13 +99,17 @@ heatmap2 <- ggplot(
     mid = "white",
     high = "red",
     midpoint = 0,
+    limits = selection_limits,
     na.value = "grey80"
   ) +
   labs(
     title = "Selection across resistance phenotypes",
-    subtitle = "Rows: treatment coverage (%) | Columns: target PfPR (%)",
+    subtitle = paste(
+      "Rows: treatment coverage (%) |",
+      "Columns: target PfPR (%)"
+    ),
     x = "Slow parasite clearance (days)",
-    y = "LPF parameter",
+    y = "Resistant parasite efficacy parameter",
     fill = "Mean s\n(per year)"
   ) +
   theme_minimal() +
@@ -104,7 +120,10 @@ heatmap2 <- ggplot(
 print(heatmap2)
 
 ggsave(
-  here::here("figures", "selection_resistance_phenotypes.png"),
+  here::here(
+    "figures",
+    "selection_resistance_phenotypes.png"
+  ),
   plot = heatmap2,
   width = 14,
   height = 10,

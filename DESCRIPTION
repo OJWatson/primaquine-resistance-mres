@@ -17,4 +17,4 @@ Imports:
 Suggests:
     devtools
 Remotes:
-    OJWatson/magenta
+    rubysaville05/magenta@05c17231557b81aae38e6570eb817a0a8cf72069
