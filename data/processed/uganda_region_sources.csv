@@ -1,10 +1,10 @@
 "region","year","variable","source","role","estimate","lower","upper","spatial_p10","spatial_p90","interval_type","survey_id","n"
-"East Central",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.134,0.0946813022074854,0.186286925291297,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",213
-"East Central",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.291,0.265669074332412,0.317701237832646,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",1168
-"East Central",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.711,0.642106203572058,0.771354281379607,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",186
-"East Central",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.624,0.59106451744245,0.655827468244216,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",856
-"East Central",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.344,0.277823200642312,0.41684143757265,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",176
-"East Central",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.58,0.507564606850969,0.649145676083881,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",183
+"East Central",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.134,0.0946813022074854,0.186286925291297,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",213
+"East Central",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.291,0.265669074332412,0.317701237832646,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",1168
+"East Central",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.711,0.642106203572058,0.771354281379607,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",186
+"East Central",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.624,0.59106451744245,0.655827468244216,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",856
+"East Central",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.344,0.277823200642312,0.41684143757265,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",176
+"East Central",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.58,0.507564606850969,0.649145676083881,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",183
 "East Central",2000,"ft","MAP","pooled",0.473411677230291,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,854
 "East Central",2001,"ft","MAP","pooled",0.476830436812391,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,854
 "East Central",2002,"ft","MAP","pooled",0.472857376121965,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,854
@@ -57,12 +57,12 @@
 "East Central",2023,"ft","Site file","pooled",0.727918093582759,NA,NA,0.727947413921356,0.727947413921356,"none (site file gives a point estimate)",NA,854
 "East Central",2024,"ft","Site file","pooled",0.730568729853068,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,854
 "East Central",2025,"ft","Site file","pooled",0.730567149001194,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,854
-"Eastern",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.166,0.113772106858067,0.235823618915649,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",142
-"Eastern",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.454,0.423284339971564,0.485069851715774,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",994
-"Eastern",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.68,0.577371463813204,0.767732455119688,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",89
-"Eastern",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.647,0.619471896573615,0.67358600198446,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",1195
-"Eastern",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.53,0.479899371987793,0.579503242971299,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",382
-"Eastern",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.588,0.547975640096499,0.626893422210306,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",594
+"Eastern",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.166,0.113772106858067,0.235823618915649,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",142
+"Eastern",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.454,0.423284339971564,0.485069851715774,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",994
+"Eastern",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.68,0.577371463813204,0.767732455119688,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",89
+"Eastern",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.647,0.619471896573615,0.67358600198446,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",1195
+"Eastern",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.53,0.479899371987793,0.579503242971299,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",382
+"Eastern",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.588,0.547975640096499,0.626893422210306,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",594
 "Eastern",2000,"ft","MAP","pooled",0.473313369387747,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,473
 "Eastern",2001,"ft","MAP","pooled",0.476731933044673,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,473
 "Eastern",2002,"ft","MAP","pooled",0.472750843267341,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,473
@@ -115,11 +115,11 @@
 "Eastern",2023,"ft","Site file","pooled",0.725955376554485,NA,NA,0.723340809345245,0.727947413921356,"none (site file gives a point estimate)",NA,473
 "Eastern",2024,"ft","Site file","pooled",0.728421457214681,NA,NA,0.726123213768005,0.730598628520966,"none (site file gives a point estimate)",NA,473
 "Eastern",2025,"ft","Site file","pooled",0.728290712642017,NA,NA,0.726148962974548,0.730598628520966,"none (site file gives a point estimate)",NA,473
-"Kampala",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.225,0.128342536995142,0.364049360536237,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",46
-"Kampala",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.476,0.41920864135475,0.533418896747411,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",290
-"Kampala",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.515,0.396959654365359,0.631390211617093,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",66
-"Kampala",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.375,0.278556123963135,0.482503091896545,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",83
-"Kampala",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.255,0.158484122476127,0.383506577980693,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",55
+"Kampala",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.225,0.128342536995142,0.364049360536237,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",46
+"Kampala",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.476,0.41920864135475,0.533418896747411,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",290
+"Kampala",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.515,0.396959654365359,0.631390211617093,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",66
+"Kampala",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.375,0.278556123963135,0.482503091896545,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",83
+"Kampala",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.255,0.158484122476127,0.383506577980693,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",55
 "Kampala",2000,"ft","MAP","pooled",0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,19
 "Kampala",2001,"ft","MAP","pooled",0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,19
 "Kampala",2002,"ft","MAP","pooled",0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,19
@@ -172,12 +172,12 @@
 "Kampala",2023,"ft","Site file","pooled",0.727947413818128,NA,NA,0.727947413921356,0.727947413921356,"none (site file gives a point estimate)",NA,19
 "Kampala",2024,"ft","Site file","pooled",0.730598628419863,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,19
 "Kampala",2025,"ft","Site file","pooled",0.730598628411989,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,19
-"Karamoja",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.251,0.196834355900793,0.314239360102121,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",207
-"Karamoja",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.613,0.575545987642314,0.649163661701603,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",669
-"Karamoja",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.729,0.679617190790179,0.773310024399695,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",343
-"Karamoja",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.703,0.652836567604102,0.748705158708606,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",346
-"Karamoja",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.515,0.421858200043012,0.607111342595863,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",108
-"Karamoja",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.358,0.295394131159944,0.425855127891179,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",204
+"Karamoja",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.251,0.196834355900793,0.314239360102121,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",207
+"Karamoja",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.613,0.575545987642314,0.649163661701603,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",669
+"Karamoja",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.729,0.679617190790179,0.773310024399695,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",343
+"Karamoja",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.703,0.652836567604102,0.748705158708606,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",346
+"Karamoja",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.515,0.421858200043012,0.607111342595863,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",108
+"Karamoja",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.358,0.295394131159944,0.425855127891179,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",204
 "Karamoja",2000,"ft","MAP","pooled",0.473304184656627,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,1975
 "Karamoja",2001,"ft","MAP","pooled",0.476722739959046,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,1975
 "Karamoja",2002,"ft","MAP","pooled",0.472740894931852,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,1975
@@ -230,12 +230,12 @@
 "Karamoja",2023,"ft","Site file","pooled",0.727353703005439,NA,NA,0.726082801818848,0.727947413921356,"none (site file gives a point estimate)",NA,1975
 "Karamoja",2024,"ft","Site file","pooled",0.729996642992115,NA,NA,0.728602111339569,0.730598628520966,"none (site file gives a point estimate)",NA,1975
 "Karamoja",2025,"ft","Site file","pooled",0.729996443300672,NA,NA,0.728627622127533,0.730598628520966,"none (site file gives a point estimate)",NA,1975
-"North Buganda",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.18,0.130866834628986,0.242434413574882,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",181
-"North Buganda",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.39,0.351974801273436,0.42941105367644,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",606
-"North Buganda",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.717,0.618816113690461,0.798143543551449,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",94
-"North Buganda",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.633,0.582049648555668,0.681141806187275,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",360
-"North Buganda",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.511,0.413497790705755,0.607672340164145,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",98
-"North Buganda",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.496,0.408416352508238,0.583829821843901,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",121
+"North Buganda",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.18,0.130866834628986,0.242434413574882,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",181
+"North Buganda",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.39,0.351974801273436,0.42941105367644,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",606
+"North Buganda",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.717,0.618816113690461,0.798143543551449,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",94
+"North Buganda",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.633,0.582049648555668,0.681141806187275,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",360
+"North Buganda",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.511,0.413497790705755,0.607672340164145,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",98
+"North Buganda",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.496,0.408416352508238,0.583829821843901,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",121
 "North Buganda",2000,"ft","MAP","pooled",0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,1846
 "North Buganda",2001,"ft","MAP","pooled",0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,1846
 "North Buganda",2002,"ft","MAP","pooled",0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,1846
@@ -288,12 +288,12 @@
 "North Buganda",2023,"ft","Site file","pooled",0.727947395203755,NA,NA,0.727947413921356,0.727947413921356,"none (site file gives a point estimate)",NA,1846
 "North Buganda",2024,"ft","Site file","pooled",0.73059860973135,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,1846
 "North Buganda",2025,"ft","Site file","pooled",0.730598607772935,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,1846
-"Northern",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.408,0.35326857612398,0.465112675021412,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",293
-"Northern",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.656,0.622168547028035,0.688319701822681,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",789
-"Northern",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.69,0.62317240326145,0.749735696947643,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",202
-"Northern",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.732,0.700868141065853,0.760996720483931,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",831
-"Northern",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.727,0.682643574705497,0.767270398065666,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",423
-"Northern",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.724,0.6795282178798,0.764439755251217,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",423
+"Northern",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.408,0.35326857612398,0.465112675021412,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",293
+"Northern",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.656,0.622168547028035,0.688319701822681,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",789
+"Northern",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.69,0.62317240326145,0.749735696947643,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",202
+"Northern",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.732,0.700868141065853,0.760996720483931,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",831
+"Northern",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.727,0.682643574705497,0.767270398065666,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",423
+"Northern",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.724,0.6795282178798,0.764439755251217,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",423
 "Northern",2000,"ft","MAP","pooled",0.473353174283623,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,2090
 "Northern",2001,"ft","MAP","pooled",0.476765390521005,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,2090
 "Northern",2002,"ft","MAP","pooled",0.47280589883151,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,2090
@@ -346,12 +346,12 @@
 "Northern",2023,"ft","Site file","pooled",0.727868114538475,NA,NA,0.727877736091614,0.727947413921356,"none (site file gives a point estimate)",NA,2090
 "Northern",2024,"ft","Site file","pooled",0.730520536336986,NA,NA,0.730529963970184,0.730598628520966,"none (site file gives a point estimate)",NA,2090
 "Northern",2025,"ft","Site file","pooled",0.730520995623845,NA,NA,0.730530679225922,0.730598628520966,"none (site file gives a point estimate)",NA,2090
-"South Buganda",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.174,0.114714842268431,0.255095400709723,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",111
-"South Buganda",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.471,0.426660652918956,0.515801766266104,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",478
-"South Buganda",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.552,0.420342218529801,0.676750531324974,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",54
-"South Buganda",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.592,0.53346045860923,0.648040423863504,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",279
-"South Buganda",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.66,0.532687806753562,0.767750119715529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",59
-"South Buganda",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.401,0.302745812983761,0.507913373552003,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",84
+"South Buganda",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.174,0.114714842268431,0.255095400709723,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",111
+"South Buganda",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.471,0.426660652918956,0.515801766266104,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",478
+"South Buganda",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.552,0.420342218529801,0.676750531324974,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",54
+"South Buganda",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.592,0.53346045860923,0.648040423863504,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",279
+"South Buganda",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.66,0.532687806753562,0.767750119715529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",59
+"South Buganda",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.401,0.302745812983761,0.507913373552003,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",84
 "South Buganda",2000,"ft","MAP","pooled",0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,1318
 "South Buganda",2001,"ft","MAP","pooled",0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,1318
 "South Buganda",2002,"ft","MAP","pooled",0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,1318
@@ -404,12 +404,12 @@
 "South Buganda",2023,"ft","Site file","pooled",0.727947258768345,NA,NA,0.727947413921356,0.727947413921356,"none (site file gives a point estimate)",NA,1318
 "South Buganda",2024,"ft","Site file","pooled",0.730598477630288,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,1318
 "South Buganda",2025,"ft","Site file","pooled",0.730598478721982,NA,NA,0.730598628520966,0.730598628520966,"none (site file gives a point estimate)",NA,1318
-"South West",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.1,0.0487939004527245,0.193984656817715,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",68
-"South West",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.299,0.238114365295603,0.367935625947172,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",188
-"South West",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.533,0.404455206999314,0.657307847464471,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",56
-"South West",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.276,0.225844421034149,0.33250998242529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",267
-"South West",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.525,0.409789787718722,0.637608968537914,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",70
-"South West",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.246,0.155144611270245,0.366952314160343,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",61
+"South West",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.1,0.0487939004527245,0.193984656817715,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",68
+"South West",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.299,0.238114365295603,0.367935625947172,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",188
+"South West",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.533,0.404455206999314,0.657307847464471,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",56
+"South West",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.276,0.225844421034149,0.33250998242529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",267
+"South West",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.525,0.409789787718722,0.637608968537914,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",70
+"South West",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.246,0.155144611270245,0.366952314160343,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",61
 "South West",2000,"ft","MAP","pooled",0.473210566098938,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,1064
 "South West",2001,"ft","MAP","pooled",0.476659582377901,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,1064
 "South West",2002,"ft","MAP","pooled",0.472682708619876,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,1064
@@ -462,12 +462,12 @@
 "South West",2023,"ft","Site file","pooled",0.726536614713402,NA,NA,0.726330399513245,0.727947413921356,"none (site file gives a point estimate)",NA,1064
 "South West",2024,"ft","Site file","pooled",0.729218248800052,NA,NA,0.729001939296722,0.730598628520966,"none (site file gives a point estimate)",NA,1064
 "South West",2025,"ft","Site file","pooled",0.729220075344665,NA,NA,0.729001998901367,0.730598628520966,"none (site file gives a point estimate)",NA,1064
-"West Nile",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.277,0.226058614209236,0.334459964280623,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",259
-"West Nile",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.538,0.496514299994535,0.578966048915193,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",558
-"West Nile",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.664,0.592815418839062,0.72844066117738,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",183
-"West Nile",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.74,0.697163254702857,0.778700818995066,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",442
-"West Nile",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.611,0.540875611447695,0.676813691509823,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",194
-"West Nile",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.511,0.429579963343077,0.591840536706292,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",142
+"West Nile",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.277,0.226058614209236,0.334459964280623,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",259
+"West Nile",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.538,0.496514299994535,0.578966048915193,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",558
+"West Nile",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.664,0.592815418839062,0.72844066117738,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",183
+"West Nile",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.74,0.697163254702857,0.778700818995066,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",442
+"West Nile",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.611,0.540875611447695,0.676813691509823,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",194
+"West Nile",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.511,0.429579963343077,0.591840536706292,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",142
 "West Nile",2000,"ft","MAP","pooled",0.472783958643497,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,776
 "West Nile",2001,"ft","MAP","pooled",0.476208610368847,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,776
 "West Nile",2002,"ft","MAP","pooled",0.472301228423061,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,776
@@ -520,12 +520,12 @@
 "West Nile",2023,"ft","Site file","pooled",0.722492065916914,NA,NA,0.713538825511932,0.727686285972595,"none (site file gives a point estimate)",NA,776
 "West Nile",2024,"ft","Site file","pooled",0.725245598067943,NA,NA,0.716591835021973,0.730337083339691,"none (site file gives a point estimate)",NA,776
 "West Nile",2025,"ft","Site file","pooled",0.725248092942458,NA,NA,0.716647922992706,0.730327963829041,"none (site file gives a point estimate)",NA,776
-"Western",2009,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.194,0.136508384344158,0.268184547289678,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",137
-"Western",2011,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.478,0.433011659613797,0.523348100782046,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",466
-"Western",2014,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.611,0.528307729673361,0.687763281772563,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",140
-"Western",2016,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.562,0.511674505044641,0.611081224740211,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",379
-"Western",2018,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.646,0.586596656203616,0.701215244561612,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",264
-"Western",2024,"ft","DHS/MIS","observation only (different quantity, not pooled)",0.78,0.719679747893755,0.83039920374652,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",213
+"Western",2009,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.194,0.136508384344158,0.268184547289678,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2009MIS",137
+"Western",2011,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.478,0.433011659613797,0.523348100782046,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2011DHS",466
+"Western",2014,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.611,0.528307729673361,0.687763281772563,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2014MIS",140
+"Western",2016,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.562,0.511674505044641,0.611081224740211,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2016DHS",379
+"Western",2018,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.646,0.586596656203616,0.701215244561612,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2018MIS",264
+"Western",2024,"ft","DHS/MIS","calibrates the ft consensus (regional factor, not pooled)",0.78,0.719679747893755,0.83039920374652,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)","UG2024MIS",213
 "Western",2000,"ft","MAP","pooled",0.473416084031943,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",NA,1667
 "Western",2001,"ft","MAP","pooled",0.476835335978487,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",NA,1667
 "Western",2002,"ft","MAP","pooled",0.472862759133241,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",NA,1667
