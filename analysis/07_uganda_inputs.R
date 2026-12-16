@@ -84,11 +84,7 @@ dhs <- dhs_raw |>
   mutate(
     interval_type = if_else(
       variable == "pfpr", "95% design-based sampling CI (+-2 SE)",
-      "95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)"),
-    is_uncertainty = TRUE,
-    source = "DHS/MIS survey",
-    weights = NA_character_
-  )
+      "95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)"))
 # ft: no CI from the API, so compute the Wilson interval
 w <- wilson(dhs$estimate, dhs$n)
 fill_ft <- dhs$variable == "ft" & is.na(dhs$lower)
@@ -137,40 +133,28 @@ pop <- s$population$population_total |>
   group_by(name_1, urban_rural, year) |> summarise(par = sum(par), .groups = "drop")
 
 # Pixel weights: population density by year (district population / area)
-pop_weights <- function(template) {
-  pop_d <- pop |> group_by(name_1, year) |> summarise(par = sum(par), .groups = "drop")
-  shp$area_km2 <- as.numeric(st_area(shp)) / 1e6
-  layers <- lapply(years, function(y) {
-    d <- pop_d |> filter(year == pop_d$year[which.min(abs(pop_d$year - y))]) # nearest year if out of range
-    v <- vect(left_join(shp, d, by = "name_1") |> mutate(dens = par / area_km2))
-    rasterize(v, template[[1]], field = "dens")
-  })
-  out <- rast(layers); names(out) <- years
-  list(r = out, weights = "population density (site file)")
-}
-pw <- pop_weights(pfpr_r)
+pop_d <- pop |> group_by(name_1, year) |> summarise(par = sum(par), .groups = "drop")
+shp$area_km2 <- as.numeric(st_area(shp)) / 1e6
+pw <- rast(lapply(years, function(y) {
+  d <- pop_d |> filter(year == pop_d$year[which.min(abs(pop_d$year - y))]) # nearest year if out of range
+  rasterize(vect(left_join(shp, d, by = "name_1") |> mutate(dens = par / area_km2)), pfpr_r[[1]], field = "dens")
+}))
+names(pw) <- years
 
-weighted_q <- function(x, w, p) {
-  o <- order(x); x <- x[o]; w <- w[o]
-  x[which(cumsum(w) / sum(w) >= p)[1]]
-}
+# Population-weighted regional mean of a yearly raster stack, with optional credible bounds
 summarise_map <- function(r, variable, lci = NULL, uci = NULL) {
   ext <- function(x) terra::extract(x, vect(regions), exact = TRUE, ID = TRUE)
-  e <- ext(r); w <- ext(pw$r)
-  stopifnot(identical(e$ID, w$ID))
+  e <- ext(r); w <- ext(pw)
   bounds <- if (!is.null(lci)) list(lci = ext(lci), uci = ext(uci))
   bind_rows(lapply(years, function(y) {
     k <- as.character(y)
-    d <- tibble(id = e$ID, v = e[[k]], w = w[[k]] * e$fraction,
-                lo = if (!is.null(lci)) bounds$lci[[k]] else NA_real_,
-                hi = if (!is.null(lci)) bounds$uci[[k]] else NA_real_) |>
-      filter(!is.na(v), !is.na(w), w > 0)
-    d |> group_by(region = regions$region[id]) |>
+    tibble(id = e$ID, v = e[[k]], w = w[[k]] * e$fraction,
+           lo = if (!is.null(lci)) bounds$lci[[k]] else NA_real_,
+           hi = if (!is.null(lci)) bounds$uci[[k]] else NA_real_) |>
+      filter(!is.na(v), !is.na(w), w > 0) |>
+      group_by(region = regions$region[id]) |>
       summarise(estimate = weighted.mean(v, w),
-                lower = if (!is.null(lci)) weighted.mean(lo, w) else NA_real_,
-                upper = if (!is.null(lci)) weighted.mean(hi, w) else NA_real_,
-                spatial_p10 = weighted_q(v, w, 0.1), spatial_p90 = weighted_q(v, w, 0.9),
-                n = n(), .groups = "drop") |>
+                lower = weighted.mean(lo, w), upper = weighted.mean(hi, w), .groups = "drop") |>
       mutate(year = y)
   })) |> mutate(variable = variable)
 }
@@ -203,7 +187,7 @@ site_raster <- function(field) {
 }
 site_est <- bind_rows(summarise_map(site_raster("pfpr2_10"), "pfpr"),
                       summarise_map(site_raster("tx_cov"), "ft")) |>
-  mutate(source = "Site file", survey_id = NA_character_, lower = NA_real_, upper = NA_real_,
+  mutate(source = "Site file", survey_id = NA_character_,
          interval_type = "none (site file gives a point estimate)")
 
 # 5. Harmonised estimates: the site file, with bounds borrowed as a relative width ----
@@ -290,8 +274,7 @@ sources <- bind_rows(
                                    "comparison only")),
   site_est |> mutate(role = "estimate")
 ) |>
-  select(region, year, variable, source, role, estimate, lower, upper, spatial_p10, spatial_p90,
-         interval_type, survey_id, n) |>
+  select(region, year, variable, source, role, estimate, lower, upper, interval_type, survey_id, n) |>
   arrange(variable, region, source, year)
 
 dir.create(here::here("data", "processed"), showWarnings = FALSE, recursive = TRUE)
@@ -317,12 +300,8 @@ p <- ggplot() +
   facet_grid(region ~ variable, scales = "free_y") +
   scale_colour_manual(values = cols, breaks = names(cols)) +
   scale_y_continuous(labels = scales::percent) +
-  labs(x = NULL, y = NULL, colour = NULL,
-       caption = paste("Black line: the site file, used as the estimate. Grey band: bounds borrowed as a relative width from MAP (prevalence) and from the DHS/MIS",
-                       "any-antimalarial surveys (ft, averaged over the region's survey years). Orange: MAP, for comparison. Purple points (95% CI): DHS/MIS surveys,",
-                       "6-59 month microscopy prevalence and any-antimalarial use among febrile children. Neither comparison source is pooled into the estimate.",
-                       sep = "\n")) +
+  labs(x = NULL, y = NULL, colour = NULL) +
   theme_bw(base_size = 9) +
-  theme(legend.position = "top", strip.text.y = element_text(angle = 0), plot.caption = element_text(size = 6.5, hjust = 0), plot.caption.position = "plot")
+  theme(legend.position = "top", strip.text.y = element_text(angle = 0))
 dir.create(here::here("figures"), showWarnings = FALSE)
 ggsave(here::here("figures", "uganda_region_inputs.png"), p, width = 7, height = 13, dpi = 150)
