@@ -1,24 +1,19 @@
-# Uganda regional inputs: one harmonised consensus of prevalence and effective treatment (ft) with bounds,
-# plus kelch13 selection coefficients, on the 10 Uganda MIS/DHS sub-regions (DHS 2014 MIS boundaries).
+# Uganda regional inputs: prevalence and effective treatment (ft) with bounds, plus kelch13 selection
+# coefficients, on the 10 Uganda MIS/DHS sub-regions (DHS 2014 MIS boundaries).
 #
-# Sources (per region x year x variable): site file (district pfpr2_10, tx_cov), MAP 2026-08 rasters
-# (PfPR2-10, effective treatment), DHS/MIS surveys (6-59 month microscopy prevalence, ACT among febrile
-# children). District and raster values are aggregated to regions with the same population weights.
-# Consensus rule: only site and MAP pool (same quantity). estimate = mean of pooled estimates;
-# lower/upper = min of lowers / max of uppers (a source without bounds contributes its estimate). This
-# spans each source's own uncertainty and their disagreement; it is deliberately conservative, not a
-# precision-weighted meta-analytic pool.
-# Prevalence: DHS/MIS (6-59 month microscopy) is a different quantity, so it is an observation for the plot only.
-# ft: site and MAP are near-national and carry no regional signal, so the pooled curve is calibrated per region
-# to the DHS/MIS ACT-use surveys: factor = mean over survey years of DHS / pooled; factor bounds = min of
-# DHS lower / pooled and max of DHS upper / pooled (spanning survey error and year-to-year instability of the
-# region's relative position). ft = pooled * factor in every year, clamped to [0, 1]. This assumes a region's
-# treatment coverage relative to the national level is stable over time, which is what lets a factor
-# estimated from survey years apply to non-survey years.
+# The malariaverse site file is the estimate for both variables: district pfpr2_10 and tx_cov, aggregated
+# to regions with population-density weights.
+# The site file publishes no uncertainty, so bounds are borrowed as a relative width and applied to it:
+#   prevalence - MAP 2026-08 PfPR2-10 credible bounds, per region and year;
+#   ft         - DHS/MIS survey intervals for any-antimalarial use among febrile children
+#                (ML_FEVT_C_AML), averaged over that region's survey years and held fixed across years.
+# These are rough: they carry the shape of another source's uncertainty, not a joint error model.
+# MAP effective treatment and the DHS/MIS surveys are also written out and drawn on the figure so the
+# estimates can be read against the observations they are not pooled with.
 # Selection coefficients (Meier-Scherling et al. 2025, Lancet Microbe) are per sentinel district; they are
 # mapped to the region containing the district and are one value per region, repeated across years.
 #
-# Output: data/processed/uganda_region_inputs.{rds,csv} (consensus), uganda_region_sources.csv (per source),
+# Output: data/processed/uganda_region_inputs.{rds,csv}, uganda_region_sources.csv (comparison sources),
 # figures/uganda_region_inputs.png
 
 library(dplyr)
@@ -63,7 +58,7 @@ label_lookup <- c(
 
 # 2. DHS/MIS survey estimates ----
 dhs_raw <- rdhs::dhs_data(
-  countryIds = "UG", indicatorIds = c("ML_PMAL_C_MSY", "ML_FEVT_C_ACT"), breakdown = "subnational"
+  countryIds = "UG", indicatorIds = c("ML_PMAL_C_MSY", "ML_FEVT_C_AML"), breakdown = "subnational"
 )
 
 wilson <- function(p, n, z = 1.96) {
@@ -211,46 +206,36 @@ site_est <- bind_rows(summarise_map(site_raster("pfpr2_10"), "pfpr"),
   mutate(source = "Site file", survey_id = NA_character_, lower = NA_real_, upper = NA_real_,
          interval_type = "none (site file gives a point estimate)")
 
-# 5. Consensus: pool site and MAP; ft is then calibrated to DHS/MIS by region ----
-pooled <- bind_rows(map_est, site_est) |> filter(!is.na(estimate)) |>
-  mutate(lo = coalesce(lower, estimate), hi = coalesce(upper, estimate))
-consensus <- pooled |>
-  group_by(region, year, variable) |>
-  summarise(est = mean(estimate), lower = min(lo), upper = max(hi), n_sources = n(),
-            sources = paste(sort(source), collapse = ", "), .groups = "drop") |>
-  rename(estimate = est)
-
-# ft calibration: scale the pooled curve by each region's survey-to-model ratio (assumes stable relative position)
-ft_model <- consensus |> filter(variable == "ft") |>
-  select(region, year, model = estimate, model_lo = lower, model_hi = upper, n_pooled = n_sources)
-ft_factor <- dhs |> filter(variable == "ft") |>
-  inner_join(ft_model, by = c("region", "year")) |>
+# 5. Harmonised estimates: the site file, with bounds borrowed as a relative width ----
+# Prevalence takes MAP's credible interval width for that region and year. ft takes the DHS/MIS
+# any-antimalarial interval width, averaged over the region's survey years (the surveys stop in 2018 for
+# this indicator, and the width is applied to every year).
+rel_width <- function(d) transmute(d, region, year, rel_lo = lower / estimate, rel_hi = upper / estimate)
+pfpr_rel <- map_est |> filter(variable == "pfpr") |> rel_width()
+ft_rel <- dhs |> filter(variable == "ft") |> rel_width() |>
   group_by(region) |>
-  summarise(factor = mean(estimate / model), factor_lo = min(lower / model), factor_hi = max(upper / model),
-            .groups = "drop")
-stopifnot(setequal(ft_factor$region, regions$region))
+  summarise(ft_lo = mean(rel_lo), ft_hi = mean(rel_hi), .groups = "drop")
+stopifnot(setequal(ft_rel$region, regions$region))
+
 clamp01 <- function(x) pmin(pmax(x, 0), 1)
-ft_cal <- ft_model |> left_join(ft_factor, by = "region") |>
-  mutate(estimate = clamp01(model * factor),
-         lower = pmin(clamp01(model_lo * factor_lo), estimate),
-         upper = pmax(clamp01(model_hi * factor_hi), estimate),
-         variable = "ft", n_sources = n_pooled + 1L, sources = "Site file, MAP, DHS/MIS (regional calibration)")
-consensus <- bind_rows(filter(consensus, variable != "ft"),
-                       ft_cal |> select(region, year, variable, estimate, lower, upper, n_sources, sources,
-                                        ft_model = model, ft_region_factor = factor))
+harmonised <- site_est |>
+  select(region, year, variable, estimate) |>
+  left_join(pfpr_rel, by = c("region", "year")) |>
+  left_join(ft_rel, by = "region") |>
+  mutate(rel_lo = if_else(variable == "ft", ft_lo, rel_lo),
+         rel_hi = if_else(variable == "ft", ft_hi, rel_hi),
+         lower = clamp01(estimate * rel_lo), upper = clamp01(estimate * rel_hi)) |>
+  select(region, year, variable, estimate, lower, upper)
+stopifnot(all(harmonised$lower <= harmonised$estimate), all(harmonised$upper >= harmonised$estimate))
+
 grid <- expand_grid(region = regions$region, year = years)
-consensus_wide <- grid |>
+inputs_wide <- grid |>
   left_join(
-    consensus |> select(-ft_model, -ft_region_factor) |>
-      pivot_wider(names_from = variable, values_from = c(estimate, lower, upper, n_sources, sources),
-                  names_glue = "{variable}_{.value}"),
-    by = c("region", "year")) |>
-  left_join(
-    ft_cal |> select(region, year, ft_model = model, ft_region_factor = factor),
+    harmonised |> pivot_wider(names_from = variable, values_from = c(estimate, lower, upper),
+                              names_glue = "{variable}_{.value}"),
     by = c("region", "year")) |>
   rename(pfpr = pfpr_estimate, ft = ft_estimate) |>
-  select(region, year, pfpr, pfpr_lower, pfpr_upper, pfpr_n_sources, pfpr_sources,
-         ft, ft_lower, ft_upper, ft_model, ft_region_factor, ft_n_sources, ft_sources)
+  select(region, year, pfpr, pfpr_lower, pfpr_upper, ft, ft_lower, ft_upper)
 
 # 6. Kelch13 selection coefficients, sentinel district -> region containing it ----
 paper_csv <- tempfile(fileext = ".csv")
@@ -293,16 +278,17 @@ sel_region <- regions |> st_drop_geometry() |> left_join(sel_region, by = "regio
   left_join(dist_region |> group_by(region) |> summarise(sel_districts = paste(sort(district), collapse = ", ")),
             by = "region")
 
-inputs <- consensus_wide |> left_join(sel_region, by = "region") |> arrange(region, year)
+inputs <- inputs_wide |> left_join(sel_region, by = "region") |> arrange(region, year)
 stopifnot(nrow(inputs) == 10 * length(years), !anyDuplicated(inputs[c("region", "year")]))
 
-# 7. Per-source observations (for the plot) ----
+# 7. Comparison sources (for the plot) ----
 sources <- bind_rows(
   dhs |> mutate(source = "DHS/MIS",
-                role = if_else(variable == "ft", "calibrates the ft consensus (regional factor, not pooled)",
-                               "observation only (different quantity, not pooled)")),
-  map_est |> mutate(role = "pooled"),
-  site_est |> mutate(role = "pooled")
+                role = if_else(variable == "ft", "sets the ft interval width; estimate for comparison only",
+                               "comparison only (6-59 month microscopy, a different quantity)")),
+  map_est |> mutate(role = if_else(variable == "pfpr", "sets the prevalence interval width; estimate for comparison only",
+                                   "comparison only")),
+  site_est |> mutate(role = "estimate")
 ) |>
   select(region, year, variable, source, role, estimate, lower, upper, spatial_p10, spatial_p90,
          interval_type, survey_id, n) |>
@@ -313,32 +299,28 @@ saveRDS(inputs, here::here("data", "processed", "uganda_region_inputs.rds"))
 write.csv(inputs, here::here("data", "processed", "uganda_region_inputs.csv"), row.names = FALSE)
 write.csv(sources, here::here("data", "processed", "uganda_region_sources.csv"), row.names = FALSE)
 
-cat("rows:", nrow(inputs), " pfpr consensus:", sum(!is.na(inputs$pfpr)), " ft consensus:", sum(!is.na(inputs$ft)),
-    " pfpr one source:", sum(inputs$pfpr_n_sources == 1, na.rm = TRUE),
-    " ft one source:", sum(inputs$ft_n_sources == 1, na.rm = TRUE), "\n")
+cat("rows:", nrow(inputs), " pfpr:", sum(!is.na(inputs$pfpr)), " ft:", sum(!is.na(inputs$ft)),
+    " regions with selection coefficients:", sum(!is.na(inputs$sel_K13_estimate[!duplicated(inputs$region)])), "\n")
 
 # 8. Figure ----
 lab <- c(pfpr = "Prevalence", ft = "Effective treatment (ft)")
-cols <- c(Consensus = "black", "Site file" = "#1b9e77", MAP = "#d95f02", "DHS/MIS" = "#7570b3")
-cons_long <- consensus |> mutate(source = "Consensus")
-plot_src <- sources |> filter(!is.na(estimate))
+cols <- c("Site file (estimate)" = "black", MAP = "#d95f02", "DHS/MIS" = "#7570b3")
+est_long <- harmonised |> mutate(source = "Site file (estimate)")
+plot_src <- sources |> filter(!is.na(estimate), source == "MAP")
 fac <- function(d) mutate(d, variable = factor(lab[variable], levels = lab))
 p <- ggplot() +
-  geom_ribbon(data = fac(cons_long), aes(year, ymin = lower, ymax = upper), fill = "grey60", alpha = 0.35) +
-  geom_line(data = fac(filter(plot_src, role == "pooled")), aes(year, estimate, colour = source),
-            linewidth = 0.4, alpha = 0.7) +
-  geom_line(data = fac(filter(cons_long, variable == "ft")), aes(year, ft_model), colour = "black",
-            linetype = "dashed", linewidth = 0.3, alpha = 0.5) +
-  geom_line(data = fac(cons_long), aes(year, estimate, colour = source), linewidth = 0.7) +
-  geom_pointrange(data = fac(filter(plot_src, source == "DHS/MIS")),
+  geom_ribbon(data = fac(est_long), aes(year, ymin = lower, ymax = upper), fill = "grey60", alpha = 0.35) +
+  geom_line(data = fac(plot_src), aes(year, estimate, colour = source), linewidth = 0.4, alpha = 0.8) +
+  geom_line(data = fac(est_long), aes(year, estimate, colour = source), linewidth = 0.7) +
+  geom_pointrange(data = fac(filter(sources, source == "DHS/MIS", !is.na(estimate))),
                   aes(year, estimate, ymin = lower, ymax = upper, colour = source), size = 0.3) +
   facet_grid(region ~ variable, scales = "free_y") +
   scale_colour_manual(values = cols, breaks = names(cols)) +
   scale_y_continuous(labels = scales::percent) +
   labs(x = NULL, y = NULL, colour = NULL,
-       caption = paste("Black line and grey band: consensus (mean of site and MAP, ft then calibrated; band spans both sources' bounds and their disagreement).",
-                       "Light lines: pooled sources. DHS/MIS points (95% CI): 6-59 month microscopy prevalence (not pooled) and ACT use among febrile children.",
-                       "ft: pooled curve (dashed) scaled per region to the DHS/MIS ACT surveys, assuming relative position to the national level is stable over time.",
+       caption = paste("Black line: the site file, used as the estimate. Grey band: bounds borrowed as a relative width from MAP (prevalence) and from the DHS/MIS",
+                       "any-antimalarial surveys (ft, averaged over the region's survey years). Orange: MAP, for comparison. Purple points (95% CI): DHS/MIS surveys,",
+                       "6-59 month microscopy prevalence and any-antimalarial use among febrile children. Neither comparison source is pooled into the estimate.",
                        sep = "\n")) +
   theme_bw(base_size = 9) +
   theme(legend.position = "top", strip.text.y = element_text(angle = 0), plot.caption = element_text(size = 6.5, hjust = 0), plot.caption.position = "plot")
