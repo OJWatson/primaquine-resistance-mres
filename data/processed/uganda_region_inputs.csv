@@ -1,0 +1,1041 @@
+"region","year","variable","source","survey_id","estimate","lower","upper","spatial_p10","spatial_p90","interval_type","is_uncertainty","n","weights"
+"East Central",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2009,"ft","DHS/MIS survey","UG2009MIS",0.134,0.0946813022074854,0.186286925291297,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,213,NA
+"East Central",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2011,"ft","DHS/MIS survey","UG2011DHS",0.291,0.265669074332412,0.317701237832646,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,1168,NA
+"East Central",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2014,"ft","DHS/MIS survey","UG2014MIS",0.711,0.642106203572058,0.771354281379607,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,186,NA
+"East Central",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2016,"ft","DHS/MIS survey","UG2016DHS",0.624,0.59106451744245,0.655827468244216,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,856,NA
+"East Central",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2018,"ft","DHS/MIS survey","UG2018MIS",0.344,0.277823200642312,0.41684143757265,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,176,NA
+"East Central",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2024,"ft","DHS/MIS survey","UG2024MIS",0.58,0.507564606850969,0.649145676083881,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,183,NA
+"East Central",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2000,"ft","MAP raster (2026-08 release)",NA,0.473411677230291,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2001,"ft","MAP raster (2026-08 release)",NA,0.476830436812391,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2002,"ft","MAP raster (2026-08 release)",NA,0.472857376121965,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2003,"ft","MAP raster (2026-08 release)",NA,0.449411708859375,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2004,"ft","MAP raster (2026-08 release)",NA,0.371607204284428,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2005,"ft","MAP raster (2026-08 release)",NA,0.327074264765865,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2006,"ft","MAP raster (2026-08 release)",NA,0.410155234090407,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2007,"ft","MAP raster (2026-08 release)",NA,0.464426342012314,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2008,"ft","MAP raster (2026-08 release)",NA,0.520396214591807,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2009,"ft","MAP raster (2026-08 release)",NA,0.54933219799953,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2010,"ft","MAP raster (2026-08 release)",NA,0.559200799536842,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2011,"ft","MAP raster (2026-08 release)",NA,0.608654758952684,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2012,"ft","MAP raster (2026-08 release)",NA,0.635821896660815,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2013,"ft","MAP raster (2026-08 release)",NA,0.654518991233244,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2014,"ft","MAP raster (2026-08 release)",NA,0.663927264741496,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2015,"ft","MAP raster (2026-08 release)",NA,0.678747071804,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2016,"ft","MAP raster (2026-08 release)",NA,0.693865438533994,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2017,"ft","MAP raster (2026-08 release)",NA,0.696042817962955,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2018,"ft","MAP raster (2026-08 release)",NA,0.695838487419561,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2019,"ft","MAP raster (2026-08 release)",NA,0.690738691768742,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2020,"ft","MAP raster (2026-08 release)",NA,0.563122844307253,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2021,"ft","MAP raster (2026-08 release)",NA,0.617880053543774,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2022,"ft","MAP raster (2026-08 release)",NA,0.694536216581007,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2023,"ft","MAP raster (2026-08 release)",NA,0.712975120172303,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2024,"ft","MAP raster (2026-08 release)",NA,0.715758997087847,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2025,"ft","MAP raster (2026-08 release)",NA,0.715758971895579,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,854,"population density (site file)"
+"East Central",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.592,0.209,0.976,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,432,NA
+"East Central",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.381,0.261,0.501,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,373,NA
+"East Central",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.231,0.126,0.335,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,387,NA
+"East Central",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.209,0.112,0.305,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,475,NA
+"East Central",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"East Central",2000,"pfpr","MAP raster (2026-08 release)",NA,0.470791652210162,0.302175526318057,0.649649021478579,0.361786633729935,0.586834669113159,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,613,"population density (site file)"
+"East Central",2001,"pfpr","MAP raster (2026-08 release)",NA,0.546130975570491,0.361917654405257,0.741380852882031,0.390786081552505,0.782243013381958,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2002,"pfpr","MAP raster (2026-08 release)",NA,0.561089650802378,0.362201911785858,0.780622820003425,0.389056414365768,0.833750367164612,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2003,"pfpr","MAP raster (2026-08 release)",NA,0.545757988126878,0.320755495990381,0.793403378605027,0.392198890447617,0.763714790344238,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2004,"pfpr","MAP raster (2026-08 release)",NA,0.508973358725869,0.24103308117583,0.808284280910892,0.386746108531952,0.637126863002777,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2005,"pfpr","MAP raster (2026-08 release)",NA,0.521876322741098,0.2695086730727,0.787421393996513,0.418010234832764,0.613713979721069,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2006,"pfpr","MAP raster (2026-08 release)",NA,0.585307179240262,0.394057224153068,0.77000204101381,0.457533448934555,0.67648458480835,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2007,"pfpr","MAP raster (2026-08 release)",NA,0.623221016142103,0.468845143430252,0.749932018431972,0.480907559394836,0.708577394485474,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2008,"pfpr","MAP raster (2026-08 release)",NA,0.669493318213617,0.537804953651098,0.775115049443411,0.535242795944214,0.751518428325653,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2009,"pfpr","MAP raster (2026-08 release)",NA,0.727352065674052,0.612167985618685,0.827228733395066,0.615469098091125,0.808409214019775,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2010,"pfpr","MAP raster (2026-08 release)",NA,0.750473650830859,0.573121866786383,0.904763111445519,0.652233123779297,0.835032522678375,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2011,"pfpr","MAP raster (2026-08 release)",NA,0.804181705979766,0.584537219354011,0.966054393517667,0.664309084415436,0.908367395401001,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2012,"pfpr","MAP raster (2026-08 release)",NA,0.864029183727115,0.66477401283069,0.982699816930258,0.710208594799042,0.972553312778473,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2013,"pfpr","MAP raster (2026-08 release)",NA,0.826433634147756,0.620749378302126,0.970655100941922,0.669634819030762,0.96427321434021,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2014,"pfpr","MAP raster (2026-08 release)",NA,0.720945989427755,0.543345322938701,0.885531753544914,0.557893872261047,0.911304414272308,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2015,"pfpr","MAP raster (2026-08 release)",NA,0.548915012054711,0.445373967059125,0.661670252042478,0.411164462566376,0.733336389064789,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2016,"pfpr","MAP raster (2026-08 release)",NA,0.416980389698963,0.32774680319767,0.516598430372165,0.286451756954193,0.577256381511688,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2017,"pfpr","MAP raster (2026-08 release)",NA,0.390083746952615,0.291435846336346,0.503903892280591,0.24018457531929,0.561709403991699,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2018,"pfpr","MAP raster (2026-08 release)",NA,0.414093073468612,0.288892035574094,0.563940748297552,0.220927208662033,0.608243882656097,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2019,"pfpr","MAP raster (2026-08 release)",NA,0.429386658531153,0.256503938084851,0.643963937034716,0.207935303449631,0.635606527328491,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2020,"pfpr","MAP raster (2026-08 release)",NA,0.452702392082981,0.24340645287867,0.733063550852227,0.235179796814919,0.631228923797607,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2021,"pfpr","MAP raster (2026-08 release)",NA,0.43656898269306,0.178080444578198,0.811656124752074,0.284375756978989,0.548898220062256,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2022,"pfpr","MAP raster (2026-08 release)",NA,0.375178203070969,0.107585988966928,0.774421513604029,0.294550806283951,0.441916793584824,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2023,"pfpr","MAP raster (2026-08 release)",NA,0.345659503912414,0.078560917069762,0.791180035415875,0.286052495241165,0.405885070562363,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2024,"pfpr","MAP raster (2026-08 release)",NA,0.302788889363165,0.053841687461096,0.823327431134233,0.250662505626678,0.357750862836838,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"East Central",2025,"pfpr","MAP raster (2026-08 release)",NA,0.256073268394679,0.0240330645389678,0.918449778177226,0.215568393468857,0.299939185380936,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,577,"population density (site file)"
+"Eastern",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2009,"ft","DHS/MIS survey","UG2009MIS",0.166,0.113772106858067,0.235823618915649,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,142,NA
+"Eastern",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2011,"ft","DHS/MIS survey","UG2011DHS",0.454,0.423284339971564,0.485069851715774,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,994,NA
+"Eastern",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2014,"ft","DHS/MIS survey","UG2014MIS",0.68,0.577371463813204,0.767732455119688,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,89,NA
+"Eastern",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2016,"ft","DHS/MIS survey","UG2016DHS",0.647,0.619471896573615,0.67358600198446,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,1195,NA
+"Eastern",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2018,"ft","DHS/MIS survey","UG2018MIS",0.53,0.479899371987793,0.579503242971299,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,382,NA
+"Eastern",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2024,"ft","DHS/MIS survey","UG2024MIS",0.588,0.547975640096499,0.626893422210306,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,594,NA
+"Eastern",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2000,"ft","MAP raster (2026-08 release)",NA,0.473313369387747,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2001,"ft","MAP raster (2026-08 release)",NA,0.476731933044673,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2002,"ft","MAP raster (2026-08 release)",NA,0.472750843267341,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2003,"ft","MAP raster (2026-08 release)",NA,0.44931205751018,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2004,"ft","MAP raster (2026-08 release)",NA,0.371553053888196,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2005,"ft","MAP raster (2026-08 release)",NA,0.327072305631614,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2006,"ft","MAP raster (2026-08 release)",NA,0.410091032392139,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2007,"ft","MAP raster (2026-08 release)",NA,0.464350439450946,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2008,"ft","MAP raster (2026-08 release)",NA,0.520303373699591,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2009,"ft","MAP raster (2026-08 release)",NA,0.549233056854949,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2010,"ft","MAP raster (2026-08 release)",NA,0.559100567425634,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2011,"ft","MAP raster (2026-08 release)",NA,0.60854539598375,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2012,"ft","MAP raster (2026-08 release)",NA,0.635709232936846,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2013,"ft","MAP raster (2026-08 release)",NA,0.654389430456443,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2014,"ft","MAP raster (2026-08 release)",NA,0.663800659911173,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2015,"ft","MAP raster (2026-08 release)",NA,0.678622986236187,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2016,"ft","MAP raster (2026-08 release)",NA,0.693741423080581,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2017,"ft","MAP raster (2026-08 release)",NA,0.695925555486169,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2018,"ft","MAP raster (2026-08 release)",NA,0.695726049856042,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2019,"ft","MAP raster (2026-08 release)",NA,0.690625908808092,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2020,"ft","MAP raster (2026-08 release)",NA,0.563072937989281,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2021,"ft","MAP raster (2026-08 release)",NA,0.617782433524259,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2022,"ft","MAP raster (2026-08 release)",NA,0.694399759093297,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2023,"ft","MAP raster (2026-08 release)",NA,0.712872118555316,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2024,"ft","MAP raster (2026-08 release)",NA,0.715656482368986,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2025,"ft","MAP raster (2026-08 release)",NA,0.715657609052804,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,473,"population density (site file)"
+"Eastern",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.397,0.234,0.559,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,375,NA
+"Eastern",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.143,0.031,0.256,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,456,NA
+"Eastern",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.059,0.029,0.089,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,1185,NA
+"Eastern",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.139,0.099,0.179,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,1471,NA
+"Eastern",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Eastern",2000,"pfpr","MAP raster (2026-08 release)",NA,0.610254105597472,0.421461027918683,0.788394069116583,0.463671326637268,0.77882969379425,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2001,"pfpr","MAP raster (2026-08 release)",NA,0.741680885505038,0.553908225285677,0.896812022110493,0.491077959537506,0.987475037574768,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2002,"pfpr","MAP raster (2026-08 release)",NA,0.767329279952865,0.585575157967028,0.929331309507852,0.497252196073532,0.999772131443024,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2003,"pfpr","MAP raster (2026-08 release)",NA,0.746275904357732,0.537282585533709,0.93370285066808,0.501411855220795,0.99825131893158,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2004,"pfpr","MAP raster (2026-08 release)",NA,0.64654899194122,0.380964623000095,0.890986632286955,0.46363091468811,0.900638580322266,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2005,"pfpr","MAP raster (2026-08 release)",NA,0.545591770958622,0.305648875936377,0.779129091606485,0.372012466192245,0.740522623062134,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2006,"pfpr","MAP raster (2026-08 release)",NA,0.486155851046169,0.304864729989615,0.663800734039802,0.295908093452454,0.663809597492218,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2007,"pfpr","MAP raster (2026-08 release)",NA,0.444756425045079,0.306285189893908,0.579914427775225,0.238278642296791,0.633670151233673,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2008,"pfpr","MAP raster (2026-08 release)",NA,0.447504112138278,0.326860905743512,0.566640453632809,0.222343042492867,0.645769655704498,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2009,"pfpr","MAP raster (2026-08 release)",NA,0.48613591657521,0.380307428235623,0.593180390291805,0.237554416060448,0.690650284290314,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2010,"pfpr","MAP raster (2026-08 release)",NA,0.51152036794017,0.385419728000216,0.64822093784852,0.242789193987846,0.726597011089325,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2011,"pfpr","MAP raster (2026-08 release)",NA,0.546398096059885,0.407976042657187,0.700232363891283,0.229554951190948,0.807780027389526,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2012,"pfpr","MAP raster (2026-08 release)",NA,0.566043196912843,0.454738112939311,0.684225441340333,0.200017884373665,0.884167492389679,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2013,"pfpr","MAP raster (2026-08 release)",NA,0.489938231365075,0.377054026696281,0.615383482000847,0.141524717211723,0.844795167446136,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2014,"pfpr","MAP raster (2026-08 release)",NA,0.389632802668449,0.290384106968659,0.50276036247732,0.121660396456718,0.694048166275024,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2015,"pfpr","MAP raster (2026-08 release)",NA,0.274196310899758,0.214288761405672,0.34502973775638,0.11422324180603,0.458492815494537,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2016,"pfpr","MAP raster (2026-08 release)",NA,0.198195225007936,0.149842198942033,0.253100014643825,0.108808539807796,0.304017215967178,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2017,"pfpr","MAP raster (2026-08 release)",NA,0.175062467561036,0.126994464420166,0.228921537136733,0.10261869430542,0.249917134642601,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2018,"pfpr","MAP raster (2026-08 release)",NA,0.174696125990186,0.123551858329619,0.237656593769832,0.0961176082491875,0.271378129720688,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2019,"pfpr","MAP raster (2026-08 release)",NA,0.192687875261011,0.12584584140094,0.279556178473652,0.0987108647823334,0.265184581279755,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2020,"pfpr","MAP raster (2026-08 release)",NA,0.249423311593949,0.15461805757152,0.384081224926362,0.133919462561607,0.366047412157059,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2021,"pfpr","MAP raster (2026-08 release)",NA,0.340160565326612,0.14847687762006,0.611629503625278,0.207933664321899,0.511104345321655,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2022,"pfpr","MAP raster (2026-08 release)",NA,0.391742420579176,0.11774322776133,0.7613824147104,0.271855384111404,0.520761013031006,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2023,"pfpr","MAP raster (2026-08 release)",NA,0.409011595818339,0.0953357713606997,0.824794517072288,0.300889849662781,0.513956248760223,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2024,"pfpr","MAP raster (2026-08 release)",NA,0.369420820308784,0.0637749915626333,0.845821818816622,0.278430610895157,0.463125914335251,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Eastern",2025,"pfpr","MAP raster (2026-08 release)",NA,0.2959734185201,0.0281314797340639,0.892979151871431,0.22699011862278,0.368051469326019,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,436,"population density (site file)"
+"Kampala",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2009,"ft","DHS/MIS survey","UG2009MIS",0.225,0.128342536995142,0.364049360536237,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,46,NA
+"Kampala",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2011,"ft","DHS/MIS survey","UG2011DHS",0.476,0.41920864135475,0.533418896747411,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,290,NA
+"Kampala",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2014,"ft","DHS/MIS survey","UG2014MIS",0.515,0.396959654365359,0.631390211617093,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,66,NA
+"Kampala",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2016,"ft","DHS/MIS survey","UG2016DHS",0.375,0.278556123963135,0.482503091896545,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,83,NA
+"Kampala",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2018,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2024,"ft","DHS/MIS survey","UG2024MIS",0.255,0.158484122476127,0.383506577980693,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,55,NA
+"Kampala",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2000,"ft","MAP raster (2026-08 release)",NA,0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2001,"ft","MAP raster (2026-08 release)",NA,0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2002,"ft","MAP raster (2026-08 release)",NA,0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2003,"ft","MAP raster (2026-08 release)",NA,0.449419021606445,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2004,"ft","MAP raster (2026-08 release)",NA,0.371611177921295,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2005,"ft","MAP raster (2026-08 release)",NA,0.327074408531189,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2006,"ft","MAP raster (2026-08 release)",NA,0.410159945487976,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2007,"ft","MAP raster (2026-08 release)",NA,0.464431911706924,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2008,"ft","MAP raster (2026-08 release)",NA,0.520403027534485,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2009,"ft","MAP raster (2026-08 release)",NA,0.549339473247528,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2010,"ft","MAP raster (2026-08 release)",NA,0.559208154678345,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2011,"ft","MAP raster (2026-08 release)",NA,0.608662784099579,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2012,"ft","MAP raster (2026-08 release)",NA,0.635830163955688,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2013,"ft","MAP raster (2026-08 release)",NA,0.654528498649597,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2014,"ft","MAP raster (2026-08 release)",NA,0.66393655538559,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2015,"ft","MAP raster (2026-08 release)",NA,0.678756177425385,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2016,"ft","MAP raster (2026-08 release)",NA,0.693874537944794,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2017,"ft","MAP raster (2026-08 release)",NA,0.696051418781281,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2018,"ft","MAP raster (2026-08 release)",NA,0.695846736431122,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2019,"ft","MAP raster (2026-08 release)",NA,0.690746963024139,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2020,"ft","MAP raster (2026-08 release)",NA,0.563126504421234,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2021,"ft","MAP raster (2026-08 release)",NA,0.617887318134308,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2022,"ft","MAP raster (2026-08 release)",NA,0.694546520709991,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2023,"ft","MAP raster (2026-08 release)",NA,0.712983012199402,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2024,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2025,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,19,"population density (site file)"
+"Kampala",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.054,0.01,0.098,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,162,NA
+"Kampala",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.004,0,0.013,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,220,NA
+"Kampala",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.002,0,0.006,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,248,NA
+"Kampala",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.004,0,0.013,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,236,NA
+"Kampala",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Kampala",2000,"pfpr","MAP raster (2026-08 release)",NA,0.284251573174307,0.104399694260123,0.511151543713288,0.265203982591629,0.295709550380707,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2001,"pfpr","MAP raster (2026-08 release)",NA,0.323786657005796,0.148111060586655,0.567330744758507,0.305728852748871,0.333087474107742,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2002,"pfpr","MAP raster (2026-08 release)",NA,0.295899355916906,0.144691326069536,0.49457098284811,0.276835411787033,0.302355527877808,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2003,"pfpr","MAP raster (2026-08 release)",NA,0.220512526907981,0.123663194024902,0.331991752535853,0.208450883626938,0.232941001653671,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2004,"pfpr","MAP raster (2026-08 release)",NA,0.155199281301791,0.0840244705458799,0.276326604994052,0.142944887280464,0.168967127799988,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2005,"pfpr","MAP raster (2026-08 release)",NA,0.129038841875541,0.0704605987084165,0.213620294521961,0.115525722503662,0.141385927796364,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2006,"pfpr","MAP raster (2026-08 release)",NA,0.124794255619857,0.0767153940810621,0.177513348632675,0.109271615743637,0.138505101203918,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2007,"pfpr","MAP raster (2026-08 release)",NA,0.125335946488006,0.0729476736756304,0.20284497712965,0.107788175344467,0.138506263494492,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2008,"pfpr","MAP raster (2026-08 release)",NA,0.124207990761248,0.0688299770921016,0.207374200991502,0.10547436773777,0.135536327958107,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2009,"pfpr","MAP raster (2026-08 release)",NA,0.119783779890202,0.0861921431122144,0.176268116064265,0.10078901052475,0.12964403629303,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2010,"pfpr","MAP raster (2026-08 release)",NA,0.105091834309965,0.0670760934043023,0.160956855327955,0.0884605422616005,0.11338298022747,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2011,"pfpr","MAP raster (2026-08 release)",NA,0.0882470103615813,0.0523814128664124,0.145089399918359,0.0745145305991173,0.0968539342284203,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2012,"pfpr","MAP raster (2026-08 release)",NA,0.0665052753666052,0.0450925042630075,0.0969920539135899,0.0561164505779743,0.0769620984792709,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2013,"pfpr","MAP raster (2026-08 release)",NA,0.0501955431109322,0.0373372692358786,0.0655311661730751,0.0427288673818111,0.0581121668219566,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2014,"pfpr","MAP raster (2026-08 release)",NA,0.0503293128192229,0.0394578095140484,0.0656536992724964,0.0436431393027306,0.056289441883564,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2015,"pfpr","MAP raster (2026-08 release)",NA,0.0631353193445268,0.0532371731941073,0.0746410656656162,0.0565378367900848,0.0692866519093513,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2016,"pfpr","MAP raster (2026-08 release)",NA,0.0769674664921756,0.0641039114160286,0.0897696846203276,0.0709465816617012,0.080139696598053,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2017,"pfpr","MAP raster (2026-08 release)",NA,0.0822469895687325,0.0676487507863844,0.0973891657967001,0.0757337138056755,0.0845680087804794,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2018,"pfpr","MAP raster (2026-08 release)",NA,0.0751914652350547,0.0587591179379088,0.0944560425294561,0.0686270594596863,0.0785789787769318,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2019,"pfpr","MAP raster (2026-08 release)",NA,0.0653184399787859,0.0444064954917782,0.0896093058717416,0.0591295696794987,0.0698830932378769,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2020,"pfpr","MAP raster (2026-08 release)",NA,0.0734039119587361,0.040643700847877,0.119861371565797,0.0667617693543434,0.0787271484732628,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2021,"pfpr","MAP raster (2026-08 release)",NA,0.091887977974257,0.0300322900173791,0.210421035198805,0.0839981511235237,0.095878928899765,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2022,"pfpr","MAP raster (2026-08 release)",NA,0.107684599900446,0.0184600496533206,0.351757335433195,0.100574590265751,0.110364764928818,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2023,"pfpr","MAP raster (2026-08 release)",NA,0.120847191762927,0.0191206019619211,0.466210427599818,0.114419221878052,0.124552048742771,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2024,"pfpr","MAP raster (2026-08 release)",NA,0.120648172150005,0.0207927743477022,0.504518592456872,0.115123957395554,0.12499126791954,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Kampala",2025,"pfpr","MAP raster (2026-08 release)",NA,0.122071745408841,0.016271723695509,0.475121427266695,0.116412684321404,0.126109272241592,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,19,"population density (site file)"
+"Karamoja",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2009,"ft","DHS/MIS survey","UG2009MIS",0.251,0.196834355900793,0.314239360102121,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,207,NA
+"Karamoja",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2011,"ft","DHS/MIS survey","UG2011DHS",0.613,0.575545987642314,0.649163661701603,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,669,NA
+"Karamoja",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2014,"ft","DHS/MIS survey","UG2014MIS",0.729,0.679617190790179,0.773310024399695,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,343,NA
+"Karamoja",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2016,"ft","DHS/MIS survey","UG2016DHS",0.703,0.652836567604102,0.748705158708606,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,346,NA
+"Karamoja",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2018,"ft","DHS/MIS survey","UG2018MIS",0.515,0.421858200043012,0.607111342595863,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,108,NA
+"Karamoja",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2024,"ft","DHS/MIS survey","UG2024MIS",0.358,0.295394131159944,0.425855127891179,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,204,NA
+"Karamoja",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2000,"ft","MAP raster (2026-08 release)",NA,0.473304184656627,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2001,"ft","MAP raster (2026-08 release)",NA,0.476722739959046,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2002,"ft","MAP raster (2026-08 release)",NA,0.472740894931852,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2003,"ft","MAP raster (2026-08 release)",NA,0.449302754618187,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2004,"ft","MAP raster (2026-08 release)",NA,0.371547995584072,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2005,"ft","MAP raster (2026-08 release)",NA,0.327072122714091,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2006,"ft","MAP raster (2026-08 release)",NA,0.410085033974343,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2007,"ft","MAP raster (2026-08 release)",NA,0.464343352611475,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2008,"ft","MAP raster (2026-08 release)",NA,0.52029470193302,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2009,"ft","MAP raster (2026-08 release)",NA,0.549223798646454,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2010,"ft","MAP raster (2026-08 release)",NA,0.559091209017323,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2011,"ft","MAP raster (2026-08 release)",NA,0.608535186386631,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2012,"ft","MAP raster (2026-08 release)",NA,0.635698714977195,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2013,"ft","MAP raster (2026-08 release)",NA,0.654377330789588,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2014,"ft","MAP raster (2026-08 release)",NA,0.663788834060192,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2015,"ft","MAP raster (2026-08 release)",NA,0.678611397282144,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2016,"ft","MAP raster (2026-08 release)",NA,0.693729851127683,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2017,"ft","MAP raster (2026-08 release)",NA,0.695914611434146,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2018,"ft","MAP raster (2026-08 release)",NA,0.695715557414597,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2019,"ft","MAP raster (2026-08 release)",NA,0.690615386429996,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2020,"ft","MAP raster (2026-08 release)",NA,0.563068282192927,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2021,"ft","MAP raster (2026-08 release)",NA,0.617771962978793,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2022,"ft","MAP raster (2026-08 release)",NA,0.694383202246189,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2023,"ft","MAP raster (2026-08 release)",NA,0.712858151323984,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2024,"ft","MAP raster (2026-08 release)",NA,0.715641108153046,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2025,"ft","MAP raster (2026-08 release)",NA,0.715640932343688,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1975,"population density (site file)"
+"Karamoja",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.438,0.345,0.531,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,392,NA
+"Karamoja",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.285,0.211,0.359,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,818,NA
+"Karamoja",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.379,0.272,0.485,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,448,NA
+"Karamoja",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.263,0.153,0.373,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,536,NA
+"Karamoja",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Karamoja",2000,"pfpr","MAP raster (2026-08 release)",NA,0.430264725537378,0.199930304222782,0.698307976635598,0.288561880588531,0.517447173595428,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2001,"pfpr","MAP raster (2026-08 release)",NA,0.434108399906917,0.211391443719979,0.702881656968252,0.293015539646149,0.528747081756592,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2002,"pfpr","MAP raster (2026-08 release)",NA,0.427863903244999,0.20548053048827,0.717146121358995,0.294593751430511,0.532002985477448,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2003,"pfpr","MAP raster (2026-08 release)",NA,0.440196772534228,0.204772728527059,0.777899636011348,0.311047673225403,0.547378480434418,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2004,"pfpr","MAP raster (2026-08 release)",NA,0.431041564644183,0.173248221450272,0.797421560145656,0.313146829605103,0.525814354419708,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2005,"pfpr","MAP raster (2026-08 release)",NA,0.394903539725676,0.159814144432349,0.713445478901027,0.289006620645523,0.481023728847504,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2006,"pfpr","MAP raster (2026-08 release)",NA,0.344884354032122,0.168476662840569,0.568724749192663,0.251784861087799,0.429407924413681,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2007,"pfpr","MAP raster (2026-08 release)",NA,0.299194620627578,0.164225038304995,0.46653502340108,0.208547309041023,0.394848495721817,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2008,"pfpr","MAP raster (2026-08 release)",NA,0.292169438295701,0.171969805563241,0.436038458578089,0.173848524689674,0.409628003835678,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2009,"pfpr","MAP raster (2026-08 release)",NA,0.326720194911692,0.21303145795602,0.46092950402555,0.151029020547867,0.502075731754303,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2010,"pfpr","MAP raster (2026-08 release)",NA,0.364148086980311,0.224593249767686,0.530357114417307,0.135676860809326,0.617080271244049,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2011,"pfpr","MAP raster (2026-08 release)",NA,0.408557166650971,0.251404647821279,0.596051444983819,0.152325689792633,0.712411165237427,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2012,"pfpr","MAP raster (2026-08 release)",NA,0.437056578086558,0.278897011103148,0.618669778766099,0.192501753568649,0.737207174301147,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2013,"pfpr","MAP raster (2026-08 release)",NA,0.41746558570522,0.248131475389512,0.63394310340641,0.229315534234047,0.634409606456757,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2014,"pfpr","MAP raster (2026-08 release)",NA,0.426899005374892,0.26153874343738,0.635262503737344,0.266986817121506,0.577656984329224,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2015,"pfpr","MAP raster (2026-08 release)",NA,0.441092155729602,0.324372792954203,0.574295778724718,0.254669427871704,0.692563116550446,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2016,"pfpr","MAP raster (2026-08 release)",NA,0.412541486223511,0.315096655019478,0.511279932552032,0.214044988155365,0.689001679420471,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2017,"pfpr","MAP raster (2026-08 release)",NA,0.4004043596806,0.294464285839759,0.50676933416135,0.176503866910934,0.727451503276825,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2018,"pfpr","MAP raster (2026-08 release)",NA,0.367670943760151,0.23841535949491,0.509932821202338,0.131109148263931,0.750021755695343,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2019,"pfpr","MAP raster (2026-08 release)",NA,0.287983949803057,0.149141430347582,0.468702503688849,0.097158819437027,0.589170217514038,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2020,"pfpr","MAP raster (2026-08 release)",NA,0.275952964040173,0.134405515390774,0.491707309754667,0.102754935622215,0.498550742864609,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2021,"pfpr","MAP raster (2026-08 release)",NA,0.31408159723702,0.129957858438848,0.618905886692887,0.146849170327187,0.468773037195206,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2022,"pfpr","MAP raster (2026-08 release)",NA,0.344858995181936,0.10518240398321,0.707921680095683,0.210228189826012,0.470184355974197,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2023,"pfpr","MAP raster (2026-08 release)",NA,0.358338820972592,0.0875712666367662,0.755176787192788,0.228451028466225,0.489016175270081,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2024,"pfpr","MAP raster (2026-08 release)",NA,0.337397059248047,0.0676495309311915,0.782954181725335,0.223098739981651,0.454574912786484,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"Karamoja",2025,"pfpr","MAP raster (2026-08 release)",NA,0.294792107130379,0.0342629336662965,0.844268153329846,0.208214178681374,0.378687709569931,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1962,"population density (site file)"
+"North Buganda",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2009,"ft","DHS/MIS survey","UG2009MIS",0.18,0.130866834628986,0.242434413574882,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,181,NA
+"North Buganda",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2011,"ft","DHS/MIS survey","UG2011DHS",0.39,0.351974801273436,0.42941105367644,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,606,NA
+"North Buganda",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2014,"ft","DHS/MIS survey","UG2014MIS",0.717,0.618816113690461,0.798143543551449,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,94,NA
+"North Buganda",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2016,"ft","DHS/MIS survey","UG2016DHS",0.633,0.582049648555668,0.681141806187275,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,360,NA
+"North Buganda",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2018,"ft","DHS/MIS survey","UG2018MIS",0.511,0.413497790705755,0.607672340164145,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,98,NA
+"North Buganda",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2024,"ft","DHS/MIS survey","UG2024MIS",0.496,0.408416352508238,0.583829821843901,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,121,NA
+"North Buganda",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2000,"ft","MAP raster (2026-08 release)",NA,0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2001,"ft","MAP raster (2026-08 release)",NA,0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2002,"ft","MAP raster (2026-08 release)",NA,0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2003,"ft","MAP raster (2026-08 release)",NA,0.449419021606445,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2004,"ft","MAP raster (2026-08 release)",NA,0.371611177921295,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2005,"ft","MAP raster (2026-08 release)",NA,0.327074408531189,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2006,"ft","MAP raster (2026-08 release)",NA,0.410159945487976,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2007,"ft","MAP raster (2026-08 release)",NA,0.464431911706924,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2008,"ft","MAP raster (2026-08 release)",NA,0.520403027534485,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2009,"ft","MAP raster (2026-08 release)",NA,0.549339473247528,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2010,"ft","MAP raster (2026-08 release)",NA,0.559208154678345,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2011,"ft","MAP raster (2026-08 release)",NA,0.608662784099579,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2012,"ft","MAP raster (2026-08 release)",NA,0.635830163955688,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2013,"ft","MAP raster (2026-08 release)",NA,0.654528498649597,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2014,"ft","MAP raster (2026-08 release)",NA,0.66393655538559,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2015,"ft","MAP raster (2026-08 release)",NA,0.678756177425385,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2016,"ft","MAP raster (2026-08 release)",NA,0.693874537944794,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2017,"ft","MAP raster (2026-08 release)",NA,0.696051418781281,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2018,"ft","MAP raster (2026-08 release)",NA,0.695846736431122,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2019,"ft","MAP raster (2026-08 release)",NA,0.69074696302414,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2020,"ft","MAP raster (2026-08 release)",NA,0.563126504421234,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2021,"ft","MAP raster (2026-08 release)",NA,0.617887318134308,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2022,"ft","MAP raster (2026-08 release)",NA,0.694546520709991,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2023,"ft","MAP raster (2026-08 release)",NA,0.712983012199402,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2024,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2025,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1846,"population density (site file)"
+"North Buganda",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.532,0.348,0.717,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,331,NA
+"North Buganda",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.257,0.134,0.381,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,329,NA
+"North Buganda",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.089,0.007,0.171,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,373,NA
+"North Buganda",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.114,0.073,0.155,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,425,NA
+"North Buganda",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"North Buganda",2000,"pfpr","MAP raster (2026-08 release)",NA,0.419969406278164,0.203182628543864,0.669732172994331,0.343295246362686,0.50518810749054,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2001,"pfpr","MAP raster (2026-08 release)",NA,0.448293555941995,0.240103691715813,0.693362060691946,0.382996022701263,0.527976512908936,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2002,"pfpr","MAP raster (2026-08 release)",NA,0.430425267814594,0.234378981524995,0.675736028060084,0.369044005870819,0.507341802120209,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2003,"pfpr","MAP raster (2026-08 release)",NA,0.396036144518839,0.208838769454413,0.636550798313798,0.306909620761871,0.491354644298553,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2004,"pfpr","MAP raster (2026-08 release)",NA,0.363463662939097,0.161167841133685,0.636841221024345,0.243115529417992,0.478510290384293,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2005,"pfpr","MAP raster (2026-08 release)",NA,0.376941758465338,0.172779381298375,0.631714605946675,0.240127190947533,0.491006255149841,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2006,"pfpr","MAP raster (2026-08 release)",NA,0.429928423484575,0.242979768842133,0.632680275426651,0.281836479902267,0.541218459606171,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2007,"pfpr","MAP raster (2026-08 release)",NA,0.468683721168993,0.288421922199841,0.648779182440251,0.328191727399826,0.580792486667633,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2008,"pfpr","MAP raster (2026-08 release)",NA,0.491064386182434,0.314831483865481,0.666894796078165,0.355760484933853,0.600190818309784,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2009,"pfpr","MAP raster (2026-08 release)",NA,0.4859809552647,0.327883795122764,0.652451572230621,0.359655559062958,0.608002066612244,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2010,"pfpr","MAP raster (2026-08 release)",NA,0.428175246915186,0.251681120682331,0.618799763792896,0.28209376335144,0.592915296554565,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2011,"pfpr","MAP raster (2026-08 release)",NA,0.380942529988628,0.201938031082594,0.590108410870645,0.219141691923141,0.593464255332947,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2012,"pfpr","MAP raster (2026-08 release)",NA,0.329179632560647,0.178110517328234,0.51332276289615,0.178228363394737,0.581057369709015,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2013,"pfpr","MAP raster (2026-08 release)",NA,0.264425106539202,0.139310438794612,0.434537695124349,0.133984357118607,0.508679687976837,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2014,"pfpr","MAP raster (2026-08 release)",NA,0.235643154522666,0.131332415226429,0.375640012377509,0.116273507475853,0.456791341304779,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2015,"pfpr","MAP raster (2026-08 release)",NA,0.223883003227028,0.147068708898768,0.319675896925665,0.119584508240223,0.402836829423904,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2016,"pfpr","MAP raster (2026-08 release)",NA,0.210281908488035,0.142871333627489,0.292448749952822,0.12087319791317,0.350573122501373,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2017,"pfpr","MAP raster (2026-08 release)",NA,0.201507029856072,0.133856222737547,0.286204212001753,0.11247494071722,0.336237847805023,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2018,"pfpr","MAP raster (2026-08 release)",NA,0.187984515222157,0.118086647836075,0.282405140308407,0.0941851139068604,0.361008435487747,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2019,"pfpr","MAP raster (2026-08 release)",NA,0.172800213000191,0.0939325468368657,0.295213181450113,0.0801435932517052,0.369718581438065,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2020,"pfpr","MAP raster (2026-08 release)",NA,0.181747645136856,0.0850770928952311,0.344204186404548,0.0879820585250854,0.378759413957596,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2021,"pfpr","MAP raster (2026-08 release)",NA,0.19666414429055,0.0611299965100653,0.43825782479388,0.115656457841396,0.352192997932434,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2022,"pfpr","MAP raster (2026-08 release)",NA,0.199970515414445,0.0392143245342235,0.529618917237553,0.144368544220924,0.292330741882324,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2023,"pfpr","MAP raster (2026-08 release)",NA,0.210014771745899,0.036013186102632,0.596369305738506,0.168887972831726,0.267637014389038,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2024,"pfpr","MAP raster (2026-08 release)",NA,0.21462552688564,0.0367701760636373,0.669485217783256,0.181446701288223,0.251938939094543,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"North Buganda",2025,"pfpr","MAP raster (2026-08 release)",NA,0.221406341015865,0.0254295497514974,0.821193875442365,0.188362404704094,0.26305428147316,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1354,"population density (site file)"
+"Northern",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2009,"ft","DHS/MIS survey","UG2009MIS",0.408,0.35326857612398,0.465112675021412,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,293,NA
+"Northern",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2011,"ft","DHS/MIS survey","UG2011DHS",0.656,0.622168547028035,0.688319701822681,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,789,NA
+"Northern",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2014,"ft","DHS/MIS survey","UG2014MIS",0.69,0.62317240326145,0.749735696947643,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,202,NA
+"Northern",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2016,"ft","DHS/MIS survey","UG2016DHS",0.732,0.700868141065853,0.760996720483931,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,831,NA
+"Northern",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2018,"ft","DHS/MIS survey","UG2018MIS",0.727,0.682643574705497,0.767270398065666,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,423,NA
+"Northern",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2024,"ft","DHS/MIS survey","UG2024MIS",0.724,0.6795282178798,0.764439755251217,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,423,NA
+"Northern",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2000,"ft","MAP raster (2026-08 release)",NA,0.473353174283623,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2001,"ft","MAP raster (2026-08 release)",NA,0.476765390521005,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2002,"ft","MAP raster (2026-08 release)",NA,0.47280589883151,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2003,"ft","MAP raster (2026-08 release)",NA,0.449364460266283,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2004,"ft","MAP raster (2026-08 release)",NA,0.371589784420209,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2005,"ft","MAP raster (2026-08 release)",NA,0.327067825206026,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2006,"ft","MAP raster (2026-08 release)",NA,0.410104434499051,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2007,"ft","MAP raster (2026-08 release)",NA,0.464369573172875,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2008,"ft","MAP raster (2026-08 release)",NA,0.520318713854401,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2009,"ft","MAP raster (2026-08 release)",NA,0.549238462268003,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2010,"ft","MAP raster (2026-08 release)",NA,0.559108898196477,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2011,"ft","MAP raster (2026-08 release)",NA,0.608543568687417,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2012,"ft","MAP raster (2026-08 release)",NA,0.635704779578624,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2013,"ft","MAP raster (2026-08 release)",NA,0.654394494306108,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2014,"ft","MAP raster (2026-08 release)",NA,0.663798105045228,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2015,"ft","MAP raster (2026-08 release)",NA,0.678619003453601,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2016,"ft","MAP raster (2026-08 release)",NA,0.693732609761318,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2017,"ft","MAP raster (2026-08 release)",NA,0.695910263684987,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2018,"ft","MAP raster (2026-08 release)",NA,0.695702262017935,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2019,"ft","MAP raster (2026-08 release)",NA,0.690604345241834,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2020,"ft","MAP raster (2026-08 release)",NA,0.563063938862328,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2021,"ft","MAP raster (2026-08 release)",NA,0.617798304056843,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2022,"ft","MAP raster (2026-08 release)",NA,0.694412265219649,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2023,"ft","MAP raster (2026-08 release)",NA,0.712857936521357,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2024,"ft","MAP raster (2026-08 release)",NA,0.71564186694387,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2025,"ft","MAP raster (2026-08 release)",NA,0.71564189804598,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,2090,"population density (site file)"
+"Northern",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.667,0.61,0.723,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,410,NA
+"Northern",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.21,0.119,0.301,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,704,NA
+"Northern",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.138,0.092,0.185,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,1064,NA
+"Northern",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.281,0.224,0.338,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,833,NA
+"Northern",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Northern",2000,"pfpr","MAP raster (2026-08 release)",NA,0.605973339232319,0.343183937818639,0.82012411264337,0.505276262760162,0.685801148414612,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2001,"pfpr","MAP raster (2026-08 release)",NA,0.607657458553113,0.334459111664224,0.862702828310872,0.489642202854156,0.701517939567566,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2002,"pfpr","MAP raster (2026-08 release)",NA,0.576045226811281,0.285212539701835,0.884106377240408,0.443760454654694,0.673689782619476,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2003,"pfpr","MAP raster (2026-08 release)",NA,0.558023566195181,0.248985693322317,0.925016288724702,0.421669095754623,0.656267702579498,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2004,"pfpr","MAP raster (2026-08 release)",NA,0.526196887835284,0.201953835557287,0.917890438719655,0.390812784433365,0.622290074825287,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2005,"pfpr","MAP raster (2026-08 release)",NA,0.508084525527946,0.204508282841614,0.843456207950479,0.371857017278671,0.613262414932251,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2006,"pfpr","MAP raster (2026-08 release)",NA,0.511119990523369,0.257922046205051,0.750617639477383,0.356117755174637,0.634575963020325,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2007,"pfpr","MAP raster (2026-08 release)",NA,0.504407307141532,0.2967419118274,0.690586466479861,0.344577938318253,0.641239106655121,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2008,"pfpr","MAP raster (2026-08 release)",NA,0.519671100440447,0.331984255075671,0.696413287134562,0.362199008464813,0.662893354892731,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2009,"pfpr","MAP raster (2026-08 release)",NA,0.569641177887207,0.402727465012373,0.727533943873504,0.394993126392365,0.727501571178436,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2010,"pfpr","MAP raster (2026-08 release)",NA,0.57315087973552,0.390625990963924,0.756770436501777,0.331617206335068,0.736121892929077,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2011,"pfpr","MAP raster (2026-08 release)",NA,0.490972091590342,0.300883533008195,0.709285900753818,0.231298387050629,0.673229157924652,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2012,"pfpr","MAP raster (2026-08 release)",NA,0.371992257261085,0.219299978040471,0.563691140981212,0.147747814655304,0.591467976570129,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2013,"pfpr","MAP raster (2026-08 release)",NA,0.275542080150579,0.150466563695259,0.444114580337701,0.108700007200241,0.468915462493896,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2014,"pfpr","MAP raster (2026-08 release)",NA,0.248948276731214,0.14201824932382,0.389375765556813,0.0974553376436234,0.437351047992706,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2015,"pfpr","MAP raster (2026-08 release)",NA,0.332453449787358,0.228123685468556,0.450303458746888,0.197648495435715,0.477485805749893,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2016,"pfpr","MAP raster (2026-08 release)",NA,0.439499451206881,0.32829036170165,0.548887568352579,0.309156596660614,0.543438076972961,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2017,"pfpr","MAP raster (2026-08 release)",NA,0.474201884523071,0.351063288682593,0.592341067570991,0.302312880754471,0.615460813045502,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2018,"pfpr","MAP raster (2026-08 release)",NA,0.443778934645533,0.299959301488601,0.597174502286475,0.192992016673088,0.731322646141052,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2019,"pfpr","MAP raster (2026-08 release)",NA,0.364008844377599,0.204676024536017,0.53913737492459,0.0973808914422989,0.793412327766418,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2020,"pfpr","MAP raster (2026-08 release)",NA,0.32513623764365,0.148645426490063,0.536033865831044,0.0818429216742516,0.730350732803345,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2021,"pfpr","MAP raster (2026-08 release)",NA,0.299524846749712,0.0904594754442892,0.602290084181299,0.126402750611305,0.538539052009583,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2022,"pfpr","MAP raster (2026-08 release)",NA,0.28250292517734,0.0550125666489177,0.643529097014013,0.180367007851601,0.378559976816177,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2023,"pfpr","MAP raster (2026-08 release)",NA,0.274752764597058,0.04789401428523,0.665922277195914,0.206322461366653,0.347358644008636,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2024,"pfpr","MAP raster (2026-08 release)",NA,0.267810494869274,0.0534911779574409,0.68797068904332,0.202951848506927,0.332450449466705,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"Northern",2025,"pfpr","MAP raster (2026-08 release)",NA,0.257101085733018,0.0351387602403508,0.759024224731124,0.188990771770477,0.31860214471817,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,2072,"population density (site file)"
+"South Buganda",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2009,"ft","DHS/MIS survey","UG2009MIS",0.174,0.114714842268431,0.255095400709723,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,111,NA
+"South Buganda",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2011,"ft","DHS/MIS survey","UG2011DHS",0.471,0.426660652918956,0.515801766266104,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,478,NA
+"South Buganda",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2014,"ft","DHS/MIS survey","UG2014MIS",0.552,0.420342218529801,0.676750531324974,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,54,NA
+"South Buganda",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2016,"ft","DHS/MIS survey","UG2016DHS",0.592,0.53346045860923,0.648040423863504,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,279,NA
+"South Buganda",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2018,"ft","DHS/MIS survey","UG2018MIS",0.66,0.532687806753562,0.767750119715529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,59,NA
+"South Buganda",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2024,"ft","DHS/MIS survey","UG2024MIS",0.401,0.302745812983761,0.507913373552003,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,84,NA
+"South Buganda",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2000,"ft","MAP raster (2026-08 release)",NA,0.473418891429901,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2001,"ft","MAP raster (2026-08 release)",NA,0.476837664842606,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2002,"ft","MAP raster (2026-08 release)",NA,0.47286519408226,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2003,"ft","MAP raster (2026-08 release)",NA,0.449419021606445,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2004,"ft","MAP raster (2026-08 release)",NA,0.371611177921295,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2005,"ft","MAP raster (2026-08 release)",NA,0.327074408531189,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2006,"ft","MAP raster (2026-08 release)",NA,0.410159945487976,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2007,"ft","MAP raster (2026-08 release)",NA,0.464431911706924,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2008,"ft","MAP raster (2026-08 release)",NA,0.520403027534485,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2009,"ft","MAP raster (2026-08 release)",NA,0.549339473247528,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2010,"ft","MAP raster (2026-08 release)",NA,0.559208154678345,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2011,"ft","MAP raster (2026-08 release)",NA,0.608662784099579,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2012,"ft","MAP raster (2026-08 release)",NA,0.635830163955688,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2013,"ft","MAP raster (2026-08 release)",NA,0.654528498649597,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2014,"ft","MAP raster (2026-08 release)",NA,0.66393655538559,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2015,"ft","MAP raster (2026-08 release)",NA,0.678756177425385,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2016,"ft","MAP raster (2026-08 release)",NA,0.693874537944794,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2017,"ft","MAP raster (2026-08 release)",NA,0.69605141878128,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2018,"ft","MAP raster (2026-08 release)",NA,0.695846736431122,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2019,"ft","MAP raster (2026-08 release)",NA,0.690746963024139,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2020,"ft","MAP raster (2026-08 release)",NA,0.563126504421234,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2021,"ft","MAP raster (2026-08 release)",NA,0.617887318134308,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2022,"ft","MAP raster (2026-08 release)",NA,0.694546520709991,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2023,"ft","MAP raster (2026-08 release)",NA,0.712983012199402,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2024,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2025,"ft","MAP raster (2026-08 release)",NA,0.715766966342926,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1318,"population density (site file)"
+"South Buganda",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.414,0.309,0.518,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,327,NA
+"South Buganda",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.111,0.041,0.18,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,298,NA
+"South Buganda",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.006,0,0.013,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,466,NA
+"South Buganda",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.023,0.004,0.041,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,406,NA
+"South Buganda",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South Buganda",2000,"pfpr","MAP raster (2026-08 release)",NA,0.436671691031881,0.215823553980375,0.680462132552553,0.348523050546646,0.548117399215698,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2001,"pfpr","MAP raster (2026-08 release)",NA,0.494301943528777,0.271537209543958,0.752272639069825,0.389150261878967,0.648099958896637,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2002,"pfpr","MAP raster (2026-08 release)",NA,0.456132664056627,0.252783338857123,0.706035899997609,0.332085222005844,0.620827257633209,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2003,"pfpr","MAP raster (2026-08 release)",NA,0.34871193387548,0.190329408477726,0.541480605774948,0.21658556163311,0.4958615899086,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2004,"pfpr","MAP raster (2026-08 release)",NA,0.250765923863238,0.120525448732572,0.432156258677328,0.128962561488152,0.3714220225811,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2005,"pfpr","MAP raster (2026-08 release)",NA,0.226562223887016,0.106928331310648,0.386652262310175,0.101572655141354,0.342390865087509,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2006,"pfpr","MAP raster (2026-08 release)",NA,0.251300169510324,0.131080012297125,0.398277362409127,0.115212619304657,0.391519695520401,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2007,"pfpr","MAP raster (2026-08 release)",NA,0.284387896779644,0.154485453748826,0.444650796190709,0.134076073765755,0.456516534090042,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2008,"pfpr","MAP raster (2026-08 release)",NA,0.309743241042947,0.178251042798636,0.461735292520357,0.162835478782654,0.511916518211365,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2009,"pfpr","MAP raster (2026-08 release)",NA,0.32929853898321,0.220581511536758,0.451552697781107,0.178709268569946,0.552396535873413,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2010,"pfpr","MAP raster (2026-08 release)",NA,0.30669593006216,0.195511917452548,0.438933782592378,0.161462172865868,0.509316504001617,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2011,"pfpr","MAP raster (2026-08 release)",NA,0.260596417582501,0.155159025657428,0.402105402858959,0.13661889731884,0.428299158811569,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2012,"pfpr","MAP raster (2026-08 release)",NA,0.187114094673138,0.11227516859841,0.28624549692196,0.102081492543221,0.305592656135559,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2013,"pfpr","MAP raster (2026-08 release)",NA,0.125463660456605,0.0724762606215538,0.202164799674171,0.0716693177819252,0.193950936198235,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2014,"pfpr","MAP raster (2026-08 release)",NA,0.110469708791138,0.0661452545017071,0.176521437275771,0.0664729252457619,0.171918720006943,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2015,"pfpr","MAP raster (2026-08 release)",NA,0.122488810814566,0.0828780148893773,0.176982290432045,0.0795613676309586,0.194456562399864,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2016,"pfpr","MAP raster (2026-08 release)",NA,0.132220138542639,0.090310622253616,0.188453775321888,0.092451274394989,0.201282426714897,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2017,"pfpr","MAP raster (2026-08 release)",NA,0.124222056199084,0.0835214001343293,0.178901580469679,0.0903137028217316,0.172797799110413,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2018,"pfpr","MAP raster (2026-08 release)",NA,0.0981171813155959,0.062301106370689,0.147673661505312,0.0756080001592636,0.123998634517193,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2019,"pfpr","MAP raster (2026-08 release)",NA,0.0780425396046155,0.0437324408495492,0.13267856142116,0.0596467517316341,0.0989355891942978,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2020,"pfpr","MAP raster (2026-08 release)",NA,0.0843302645132082,0.0395933427130766,0.160372616317709,0.0625536292791367,0.109200045466423,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2021,"pfpr","MAP raster (2026-08 release)",NA,0.108499390722355,0.0326604668896799,0.261028297687368,0.083953857421875,0.137474149465561,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2022,"pfpr","MAP raster (2026-08 release)",NA,0.133578781609017,0.0237653188880724,0.401072658362875,0.108848758041859,0.160616338253021,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2023,"pfpr","MAP raster (2026-08 release)",NA,0.159163805956816,0.0260928976259248,0.513523698373485,0.132360115647316,0.183200821280479,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2024,"pfpr","MAP raster (2026-08 release)",NA,0.180248588638561,0.03231808249738,0.598142604964079,0.145563617348671,0.225069910287857,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South Buganda",2025,"pfpr","MAP raster (2026-08 release)",NA,0.207469718412433,0.028526220872997,0.733524243099094,0.148118034005165,0.289077162742615,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,929,"population density (site file)"
+"South West",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2009,"ft","DHS/MIS survey","UG2009MIS",0.1,0.0487939004527245,0.193984656817715,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,68,NA
+"South West",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2011,"ft","DHS/MIS survey","UG2011DHS",0.299,0.238114365295603,0.367935625947172,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,188,NA
+"South West",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2014,"ft","DHS/MIS survey","UG2014MIS",0.533,0.404455206999314,0.657307847464471,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,56,NA
+"South West",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2016,"ft","DHS/MIS survey","UG2016DHS",0.276,0.225844421034149,0.33250998242529,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,267,NA
+"South West",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2018,"ft","DHS/MIS survey","UG2018MIS",0.525,0.409789787718722,0.637608968537914,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,70,NA
+"South West",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2024,"ft","DHS/MIS survey","UG2024MIS",0.246,0.155144611270245,0.366952314160343,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,61,NA
+"South West",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2000,"ft","MAP raster (2026-08 release)",NA,0.473210566098938,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2001,"ft","MAP raster (2026-08 release)",NA,0.476659582377901,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2002,"ft","MAP raster (2026-08 release)",NA,0.472682708619876,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2003,"ft","MAP raster (2026-08 release)",NA,0.449243368603402,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2004,"ft","MAP raster (2026-08 release)",NA,0.371487380354068,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2005,"ft","MAP raster (2026-08 release)",NA,0.326980061124398,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2006,"ft","MAP raster (2026-08 release)",NA,0.410043488652654,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2007,"ft","MAP raster (2026-08 release)",NA,0.464293043667519,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2008,"ft","MAP raster (2026-08 release)",NA,0.520248138366111,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2009,"ft","MAP raster (2026-08 release)",NA,0.549171870304854,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2010,"ft","MAP raster (2026-08 release)",NA,0.559040944059139,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2011,"ft","MAP raster (2026-08 release)",NA,0.60847127300502,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2012,"ft","MAP raster (2026-08 release)",NA,0.635624654478584,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2013,"ft","MAP raster (2026-08 release)",NA,0.654313046465767,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2014,"ft","MAP raster (2026-08 release)",NA,0.663718649989414,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2015,"ft","MAP raster (2026-08 release)",NA,0.678532118539637,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2016,"ft","MAP raster (2026-08 release)",NA,0.693645916300616,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2017,"ft","MAP raster (2026-08 release)",NA,0.69582530449512,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2018,"ft","MAP raster (2026-08 release)",NA,0.695623480064174,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2019,"ft","MAP raster (2026-08 release)",NA,0.690528005549253,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2020,"ft","MAP raster (2026-08 release)",NA,0.56301291346856,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2021,"ft","MAP raster (2026-08 release)",NA,0.617744564964783,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2022,"ft","MAP raster (2026-08 release)",NA,0.694335017469786,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2023,"ft","MAP raster (2026-08 release)",NA,0.712764012700767,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2024,"ft","MAP raster (2026-08 release)",NA,0.715551741986923,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2025,"ft","MAP raster (2026-08 release)",NA,0.715552022827954,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1064,"population density (site file)"
+"South West",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.118,0.032,0.205,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,286,NA
+"South West",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.042,0.003,0.082,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,407,NA
+"South West",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.018,0,0.043,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,643,NA
+"South West",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.012,0.001,0.022,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,696,NA
+"South West",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"South West",2000,"pfpr","MAP raster (2026-08 release)",NA,0.438270184040474,0.213480836941243,0.67039364197609,0.341280966997147,0.530274152755737,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2001,"pfpr","MAP raster (2026-08 release)",NA,0.559112818126802,0.303573485877644,0.814719864612532,0.459323137998581,0.650613844394684,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2002,"pfpr","MAP raster (2026-08 release)",NA,0.604385125132865,0.330320224251387,0.879787963156148,0.508574843406677,0.724325597286224,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2003,"pfpr","MAP raster (2026-08 release)",NA,0.594833579562209,0.369626847537411,0.831700954774461,0.44431346654892,0.770198225975037,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2004,"pfpr","MAP raster (2026-08 release)",NA,0.504360954930515,0.310718642740011,0.710019880803033,0.321201801300049,0.707159817218781,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2005,"pfpr","MAP raster (2026-08 release)",NA,0.403942736963559,0.234956938600726,0.591289034485817,0.253895789384842,0.599963307380676,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2006,"pfpr","MAP raster (2026-08 release)",NA,0.305995160879392,0.173042786398621,0.461187915293681,0.181117340922356,0.496633321046829,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2007,"pfpr","MAP raster (2026-08 release)",NA,0.232437630470577,0.118199954286746,0.374009348978823,0.111927956342697,0.429195433855057,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2008,"pfpr","MAP raster (2026-08 release)",NA,0.203840500051149,0.102642743840511,0.330943566303837,0.0919998213648796,0.394833505153656,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2009,"pfpr","MAP raster (2026-08 release)",NA,0.204000614811827,0.12055680597154,0.309799919431009,0.106546066701412,0.382335394620895,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2010,"pfpr","MAP raster (2026-08 release)",NA,0.199360066443179,0.115981778161035,0.315244675344877,0.118621177971363,0.344508647918701,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2011,"pfpr","MAP raster (2026-08 release)",NA,0.189858591352375,0.103147089535957,0.315683511685659,0.111623682081699,0.317030668258667,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2012,"pfpr","MAP raster (2026-08 release)",NA,0.163340429222623,0.0931770840267284,0.264094329802051,0.0880585312843323,0.300589293241501,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2013,"pfpr","MAP raster (2026-08 release)",NA,0.126056382607277,0.0718285879142253,0.200984319626439,0.0601393356919289,0.249824032187462,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2014,"pfpr","MAP raster (2026-08 release)",NA,0.112418469661626,0.0666117324033779,0.17084467829754,0.0538928061723709,0.212553486227989,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2015,"pfpr","MAP raster (2026-08 release)",NA,0.113986462222878,0.075141813470394,0.164243538628631,0.0632479935884476,0.181473970413208,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2016,"pfpr","MAP raster (2026-08 release)",NA,0.113674956847831,0.0731098531712347,0.170315398881884,0.0725399777293205,0.158619478344917,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2017,"pfpr","MAP raster (2026-08 release)",NA,0.104187598407203,0.0644529194989816,0.160300689142689,0.0720859989523888,0.13652503490448,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2018,"pfpr","MAP raster (2026-08 release)",NA,0.0818612233805993,0.047108094252008,0.131585263860145,0.0596124231815338,0.109083034098148,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2019,"pfpr","MAP raster (2026-08 release)",NA,0.066270513264371,0.0312564836536599,0.119333773346674,0.0473355017602444,0.0943183302879333,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2020,"pfpr","MAP raster (2026-08 release)",NA,0.0726977155296309,0.0308080291173909,0.142199788566876,0.0503321476280689,0.10040270537138,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2021,"pfpr","MAP raster (2026-08 release)",NA,0.0949157323466712,0.0323788667007342,0.227024393950293,0.0613790117204189,0.12951934337616,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2022,"pfpr","MAP raster (2026-08 release)",NA,0.12518186220836,0.0315027770239726,0.333744054725238,0.0770039111375809,0.16615355014801,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2023,"pfpr","MAP raster (2026-08 release)",NA,0.166642925797107,0.0384381226709002,0.422930687620724,0.10241611301899,0.217510372400284,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2024,"pfpr","MAP raster (2026-08 release)",NA,0.222532586931048,0.0491639593451442,0.533531822723037,0.143986880779266,0.291391462087631,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"South West",2025,"pfpr","MAP raster (2026-08 release)",NA,0.302468760138055,0.0457361320644588,0.824657504573064,0.216561585664749,0.385400474071503,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,940,"population density (site file)"
+"West Nile",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2009,"ft","DHS/MIS survey","UG2009MIS",0.277,0.226058614209236,0.334459964280623,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,259,NA
+"West Nile",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2011,"ft","DHS/MIS survey","UG2011DHS",0.538,0.496514299994535,0.578966048915193,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,558,NA
+"West Nile",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2014,"ft","DHS/MIS survey","UG2014MIS",0.664,0.592815418839062,0.72844066117738,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,183,NA
+"West Nile",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2016,"ft","DHS/MIS survey","UG2016DHS",0.74,0.697163254702857,0.778700818995066,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,442,NA
+"West Nile",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2018,"ft","DHS/MIS survey","UG2018MIS",0.611,0.540875611447695,0.676813691509823,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,194,NA
+"West Nile",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2024,"ft","DHS/MIS survey","UG2024MIS",0.511,0.429579963343077,0.591840536706292,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,142,NA
+"West Nile",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2000,"ft","MAP raster (2026-08 release)",NA,0.472783958643497,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2001,"ft","MAP raster (2026-08 release)",NA,0.476208610368847,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2002,"ft","MAP raster (2026-08 release)",NA,0.472301228423061,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2003,"ft","MAP raster (2026-08 release)",NA,0.448889574608521,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2004,"ft","MAP raster (2026-08 release)",NA,0.37133230768838,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2005,"ft","MAP raster (2026-08 release)",NA,0.326915920428954,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2006,"ft","MAP raster (2026-08 release)",NA,0.409699694150924,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2007,"ft","MAP raster (2026-08 release)",NA,0.463904598688406,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2008,"ft","MAP raster (2026-08 release)",NA,0.519729375459968,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2009,"ft","MAP raster (2026-08 release)",NA,0.548553314267409,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2010,"ft","MAP raster (2026-08 release)",NA,0.558432037766029,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2011,"ft","MAP raster (2026-08 release)",NA,0.607744518095209,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2012,"ft","MAP raster (2026-08 release)",NA,0.634861046837031,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2013,"ft","MAP raster (2026-08 release)",NA,0.653501666925914,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2014,"ft","MAP raster (2026-08 release)",NA,0.662882742103235,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2015,"ft","MAP raster (2026-08 release)",NA,0.677707296161432,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2016,"ft","MAP raster (2026-08 release)",NA,0.692794806038851,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2017,"ft","MAP raster (2026-08 release)",NA,0.694978762634432,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2018,"ft","MAP raster (2026-08 release)",NA,0.694758502582296,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2019,"ft","MAP raster (2026-08 release)",NA,0.689676391078385,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2020,"ft","MAP raster (2026-08 release)",NA,0.562632683393034,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2021,"ft","MAP raster (2026-08 release)",NA,0.617209194529526,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2022,"ft","MAP raster (2026-08 release)",NA,0.693532935213184,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2023,"ft","MAP raster (2026-08 release)",NA,0.712011094032359,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2024,"ft","MAP raster (2026-08 release)",NA,0.714799397726894,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2025,"ft","MAP raster (2026-08 release)",NA,0.714798998158052,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,776,"population density (site file)"
+"West Nile",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.464,0.337,0.591,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,476,NA
+"West Nile",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.286,0.185,0.386,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,373,NA
+"West Nile",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.241,0.187,0.294,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,448,NA
+"West Nile",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.08,0.045,0.115,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,457,NA
+"West Nile",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"West Nile",2000,"pfpr","MAP raster (2026-08 release)",NA,0.634094031410835,0.395942413000799,0.821461081785976,0.583627462387085,0.68677943944931,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2001,"pfpr","MAP raster (2026-08 release)",NA,0.637843265675383,0.404847336700153,0.854639547773837,0.575962841510773,0.699021577835083,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2002,"pfpr","MAP raster (2026-08 release)",NA,0.587988119205162,0.339802847317396,0.8325768619485,0.52222341299057,0.652316451072693,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2003,"pfpr","MAP raster (2026-08 release)",NA,0.524196840767075,0.252618404113589,0.845608656536202,0.46496120095253,0.583455324172974,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2004,"pfpr","MAP raster (2026-08 release)",NA,0.458514517032624,0.175326478538957,0.863673738104901,0.407605946063995,0.508374691009521,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2005,"pfpr","MAP raster (2026-08 release)",NA,0.435351084104142,0.177055410643262,0.788773402292458,0.391331166028976,0.485221266746521,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2006,"pfpr","MAP raster (2026-08 release)",NA,0.458564330379378,0.234404675443144,0.694662501576089,0.404840350151062,0.53182053565979,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2007,"pfpr","MAP raster (2026-08 release)",NA,0.481117612364355,0.281024297951638,0.664715248312674,0.407153010368347,0.568177342414856,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2008,"pfpr","MAP raster (2026-08 release)",NA,0.518727366794909,0.338544463188127,0.685425927946953,0.42493000626564,0.608328223228455,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2009,"pfpr","MAP raster (2026-08 release)",NA,0.557660570813456,0.388805460620007,0.715714633375121,0.453270226716995,0.648311197757721,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2010,"pfpr","MAP raster (2026-08 release)",NA,0.548788878829577,0.301716876386471,0.790678853910155,0.445577919483185,0.631684362888336,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2011,"pfpr","MAP raster (2026-08 release)",NA,0.528487687844768,0.251104364344997,0.840455252385992,0.429712325334549,0.60682487487793,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2012,"pfpr","MAP raster (2026-08 release)",NA,0.46097016940167,0.229592376647127,0.737804177161123,0.33433198928833,0.559955060482025,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2013,"pfpr","MAP raster (2026-08 release)",NA,0.354075278429713,0.181825292727685,0.587796739601273,0.217203050851822,0.481369078159332,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2014,"pfpr","MAP raster (2026-08 release)",NA,0.295357876284091,0.164721311841573,0.479457891102947,0.16960172355175,0.447725355625153,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2015,"pfpr","MAP raster (2026-08 release)",NA,0.253912391834237,0.169095593994436,0.365677386330972,0.155759125947952,0.428522199392319,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2016,"pfpr","MAP raster (2026-08 release)",NA,0.239967497253976,0.159189903572121,0.337400428484132,0.154048815369606,0.407375156879425,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2017,"pfpr","MAP raster (2026-08 release)",NA,0.306156899411168,0.200395105697654,0.429936605443359,0.226441815495491,0.44954115152359,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2018,"pfpr","MAP raster (2026-08 release)",NA,0.527196851843282,0.346277612907342,0.730072158500907,0.445780366659164,0.595003485679626,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2019,"pfpr","MAP raster (2026-08 release)",NA,0.805663147780656,0.520618755224528,0.980782892463938,0.613997876644135,0.945068955421448,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2020,"pfpr","MAP raster (2026-08 release)",NA,0.840737463225063,0.580488970461899,0.979585836795242,0.590317487716675,0.987464904785156,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2021,"pfpr","MAP raster (2026-08 release)",NA,0.646930946562961,0.349074111531927,0.886863192816872,0.377274364233017,0.86942732334137,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2022,"pfpr","MAP raster (2026-08 release)",NA,0.370375903946621,0.151779738110093,0.625891625604266,0.209767714142799,0.525284588336945,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2023,"pfpr","MAP raster (2026-08 release)",NA,0.257841032746205,0.0893776538515516,0.505352208133432,0.137628749012947,0.380614846944809,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2024,"pfpr","MAP raster (2026-08 release)",NA,0.218986040511754,0.0593060022163162,0.50093648963988,0.113201431930065,0.331238150596619,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"West Nile",2025,"pfpr","MAP raster (2026-08 release)",NA,0.210693098607136,0.0281218063656028,0.621652997742115,0.111477188766003,0.315476804971695,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,775,"population density (site file)"
+"Western",2000,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2001,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2002,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2003,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2004,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2005,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2006,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2007,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2008,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2009,"ft","DHS/MIS survey","UG2009MIS",0.194,0.136508384344158,0.268184547289678,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,137,NA
+"Western",2010,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2011,"ft","DHS/MIS survey","UG2011DHS",0.478,0.433011659613797,0.523348100782046,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,466,NA
+"Western",2012,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2013,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2014,"ft","DHS/MIS survey","UG2014MIS",0.611,0.528307729673361,0.687763281772563,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,140,NA
+"Western",2015,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2016,"ft","DHS/MIS survey","UG2016DHS",0.562,0.511674505044641,0.611081224740211,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,379,NA
+"Western",2017,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2018,"ft","DHS/MIS survey","UG2018MIS",0.646,0.586596656203616,0.701215244561612,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,264,NA
+"Western",2019,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2020,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2021,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2022,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2023,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2024,"ft","DHS/MIS survey","UG2024MIS",0.78,0.719679747893755,0.83039920374652,NA,NA,"95% binomial Wilson CI, unweighted n, no design effect (understates sampling error)",TRUE,213,NA
+"Western",2025,"ft","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2000,"ft","MAP raster (2026-08 release)",NA,0.473416084031943,NA,NA,0.473418891429901,0.473418891429901,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2001,"ft","MAP raster (2026-08 release)",NA,0.476835335978487,NA,NA,0.476837664842606,0.476837664842606,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2002,"ft","MAP raster (2026-08 release)",NA,0.472862759133241,NA,NA,0.47286519408226,0.47286519408226,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2003,"ft","MAP raster (2026-08 release)",NA,0.449416665495804,NA,NA,0.449419021606445,0.449419021606445,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2004,"ft","MAP raster (2026-08 release)",NA,0.371609473155677,NA,NA,0.371611177921295,0.371611177921295,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2005,"ft","MAP raster (2026-08 release)",NA,0.327073087382192,NA,NA,0.327074408531189,0.327074408531189,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2006,"ft","MAP raster (2026-08 release)",NA,0.410158406861966,NA,NA,0.410159945487976,0.410159945487976,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2007,"ft","MAP raster (2026-08 release)",NA,0.464430069737594,NA,NA,0.464431911706924,0.464431911706924,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2008,"ft","MAP raster (2026-08 release)",NA,0.52040096976027,NA,NA,0.520403027534485,0.520403027534485,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2009,"ft","MAP raster (2026-08 release)",NA,0.549337237322787,NA,NA,0.549339473247528,0.549339473247528,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2010,"ft","MAP raster (2026-08 release)",NA,0.559205918096208,NA,NA,0.559208154678345,0.559208154678345,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2011,"ft","MAP raster (2026-08 release)",NA,0.608660249111446,NA,NA,0.608662784099579,0.608662784099579,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2012,"ft","MAP raster (2026-08 release)",NA,0.635827462185048,NA,NA,0.635830163955688,0.635830163955688,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2013,"ft","MAP raster (2026-08 release)",NA,0.654525708931581,NA,NA,0.654528498649597,0.654528498649597,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2014,"ft","MAP raster (2026-08 release)",NA,0.663933750299049,NA,NA,0.66393655538559,0.66393655538559,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2015,"ft","MAP raster (2026-08 release)",NA,0.678753345366315,NA,NA,0.678756177425385,0.678756177425385,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2016,"ft","MAP raster (2026-08 release)",NA,0.693871664618001,NA,NA,0.693874537944794,0.693874537944794,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2017,"ft","MAP raster (2026-08 release)",NA,0.696048569893777,NA,NA,0.696051418781281,0.696051418781281,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2018,"ft","MAP raster (2026-08 release)",NA,0.695843921603366,NA,NA,0.695846736431122,0.695846736431122,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2019,"ft","MAP raster (2026-08 release)",NA,0.690744220517856,NA,NA,0.690746963024139,0.690746963024139,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2020,"ft","MAP raster (2026-08 release)",NA,0.563125033229294,NA,NA,0.563126504421234,0.563126504421234,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2021,"ft","MAP raster (2026-08 release)",NA,0.617885507692725,NA,NA,0.617887318134308,0.617887318134308,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2022,"ft","MAP raster (2026-08 release)",NA,0.694543909679204,NA,NA,0.694546520709991,0.694546520709991,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2023,"ft","MAP raster (2026-08 release)",NA,0.71298029536734,NA,NA,0.712983012199402,0.712983012199402,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2024,"ft","MAP raster (2026-08 release)",NA,0.715764316671155,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2025,"ft","MAP raster (2026-08 release)",NA,0.71576432925317,NA,NA,0.715766966342926,0.715766966342926,"none (MAP publishes no ft uncertainty)",FALSE,1667,"population density (site file)"
+"Western",2000,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2001,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2002,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2003,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2004,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2005,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2006,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2007,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2008,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2009,"pfpr","DHS/MIS survey","UG2009MIS",0.453,0.318,0.587,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,402,NA
+"Western",2010,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2011,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2012,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2013,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2014,"pfpr","DHS/MIS survey","UG2014MIS",0.184,0.103,0.265,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,475,NA
+"Western",2015,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2016,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2017,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2018,"pfpr","DHS/MIS survey","UG2018MIS",0.074,0.045,0.104,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,1090,NA
+"Western",2019,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2020,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2021,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2022,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2023,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2024,"pfpr","DHS/MIS survey","UG2024MIS",0.135,0.088,0.181,NA,NA,"95% design-based sampling CI (+-2 SE)",TRUE,971,NA
+"Western",2025,"pfpr","DHS/MIS survey",NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"Western",2000,"pfpr","MAP raster (2026-08 release)",NA,0.536764864592353,0.324493282381545,0.746249873738078,0.425199329853058,0.618591010570526,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2001,"pfpr","MAP raster (2026-08 release)",NA,0.585756520285153,0.32457708803836,0.855969324959806,0.483350902795792,0.674957156181335,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2002,"pfpr","MAP raster (2026-08 release)",NA,0.597045675445306,0.309706970575455,0.898158664581513,0.479810506105423,0.717684268951416,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2003,"pfpr","MAP raster (2026-08 release)",NA,0.606998287133422,0.315514104036281,0.920923793684892,0.483413904905319,0.745779156684875,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2004,"pfpr","MAP raster (2026-08 release)",NA,0.578029203165775,0.27353887555891,0.919834879218972,0.468562632799149,0.69778847694397,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2005,"pfpr","MAP raster (2026-08 release)",NA,0.547698723088472,0.268948992859331,0.844617953531334,0.438613295555115,0.644395709037781,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2006,"pfpr","MAP raster (2026-08 release)",NA,0.52820108076197,0.305042636266159,0.745117279284959,0.374781459569931,0.623706936836243,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2007,"pfpr","MAP raster (2026-08 release)",NA,0.493077296140194,0.308089312033313,0.667584750424379,0.294722646474838,0.60897833108902,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2008,"pfpr","MAP raster (2026-08 release)",NA,0.46230201748043,0.289775219863039,0.627331544228702,0.24345575273037,0.593778133392334,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2009,"pfpr","MAP raster (2026-08 release)",NA,0.408803674728245,0.267534759972273,0.554533300085587,0.218874901533127,0.596051931381226,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2010,"pfpr","MAP raster (2026-08 release)",NA,0.326506147633729,0.206443687408271,0.468701820090138,0.18690924346447,0.540612637996674,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2011,"pfpr","MAP raster (2026-08 release)",NA,0.284654767620771,0.174029040962063,0.425270341330948,0.160230353474617,0.489297688007355,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2012,"pfpr","MAP raster (2026-08 release)",NA,0.25930894806743,0.15756700482865,0.387350288504639,0.154300376772881,0.410003989934921,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2013,"pfpr","MAP raster (2026-08 release)",NA,0.22556045262934,0.119465208695625,0.366386228515707,0.134821191430092,0.322655290365219,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2014,"pfpr","MAP raster (2026-08 release)",NA,0.212012098838,0.113661241821373,0.342523972432168,0.12749470770359,0.28844353556633,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2015,"pfpr","MAP raster (2026-08 release)",NA,0.208383907191019,0.133228250090809,0.300729186462182,0.122643709182739,0.29589307308197,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2016,"pfpr","MAP raster (2026-08 release)",NA,0.197085182966803,0.133976158240204,0.271894901551559,0.111166872084141,0.285949468612671,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2017,"pfpr","MAP raster (2026-08 release)",NA,0.187291074090887,0.12438348026495,0.261087704511623,0.103391826152802,0.266078948974609,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2018,"pfpr","MAP raster (2026-08 release)",NA,0.169856679672832,0.104659076505703,0.25071842504541,0.0923716500401497,0.225652948021889,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2019,"pfpr","MAP raster (2026-08 release)",NA,0.149028556038624,0.0763722638594154,0.252021327446845,0.0836880803108215,0.191427364945412,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2020,"pfpr","MAP raster (2026-08 release)",NA,0.150686942587226,0.0672594654449312,0.281728678330848,0.0898579582571983,0.193746089935303,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2021,"pfpr","MAP raster (2026-08 release)",NA,0.165926553790167,0.0565612650869607,0.353773877338617,0.110102742910385,0.217685237526894,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2022,"pfpr","MAP raster (2026-08 release)",NA,0.178853519541882,0.0434880739958735,0.42320626708661,0.118270538747311,0.231901749968529,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2023,"pfpr","MAP raster (2026-08 release)",NA,0.198097226217949,0.0447703372280478,0.476052101199838,0.128997728228569,0.250159829854965,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2024,"pfpr","MAP raster (2026-08 release)",NA,0.22275276994067,0.0476904562551364,0.553047772278216,0.145036831498146,0.281747847795486,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
+"Western",2025,"pfpr","MAP raster (2026-08 release)",NA,0.255636419498786,0.0348074556673605,0.767454792091172,0.176391407847404,0.322768479585648,"MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",TRUE,1502,"population density (site file)"
