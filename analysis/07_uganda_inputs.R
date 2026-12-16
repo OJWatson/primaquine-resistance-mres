@@ -1,32 +1,19 @@
-# Uganda regional inputs: malaria prevalence and effective treatment coverage (ft) with uncertainty.
+# Uganda regional inputs: one harmonised consensus of prevalence and effective treatment (ft) with bounds,
+# plus kelch13 selection coefficients, on the 10 Uganda MIS/DHS sub-regions (DHS 2014 MIS boundaries).
 #
-# Scale: the 10 Uganda MIS/DHS sub-regions (South Buganda, North Buganda, Kampala, East Central,
-# Eastern, West Nile, Northern, Karamoja, Western, South West). These are the finest regions that
-# every MIS (2009, 2014, 2018, 2024) reports with sampling CIs, so survey uncertainty and model
-# surfaces can be compared on one set of polygons (the DHS 2014 MIS boundaries).
+# Sources (per region x year x variable): site file (district pfpr2_10, tx_cov), MAP 2026-08 rasters
+# (PfPR2-10, effective treatment), DHS/MIS surveys (6-59 month microscopy prevalence, ACT among febrile
+# children). District and raster values are aggregated to regions with the same population weights.
+# Consensus rule: only site and MAP pool (same quantity). DHS/MIS is a different quantity (6-59 month
+# microscopy; ACT use), so it is an observation for the plot only. estimate = mean of pooled estimates;
+# lower/upper = min of lowers / max of uppers (a source without bounds contributes its estimate). This
+# spans each source's own uncertainty and their disagreement; it is deliberately conservative, not a
+# precision-weighted meta-analytic pool.
+# Selection coefficients (Meier-Scherling et al. 2025, Lancet Microbe) are per sentinel district; they are
+# mapped to the region containing the district and are one value per region, repeated across years.
 #
-# Two sources, kept as separate rows (long format: region x year x variable x source):
-#  1. DHS/MIS surveys via the DHS API (rdhs; the API is public, no DHS login needed).
-#     - pfpr: microscopy prevalence, children 6-59 months. Interval = 95% design-based sampling CI
-#       (+-2 SE from the API). Not age-standardised, so not exactly PfPR2-10.
-#     - ft: children with fever who took an ACT. The API gives no CI for this indicator, so the
-#       interval is a binomial Wilson CI on the unweighted denominator. It ignores the survey
-#       design effect and so understates the true sampling error.
-#     Only survey years have values; there is no interpolation.
-#  2. Malaria Atlas Project (malariaAtlas::getRaster), 2000-2025 surfaces, 5 km pixels, aggregated
-#     to regions with population weights (population density from the site file, fetched through
-#     packit with the `gh` login; if unreachable, area weights are used, see `weights`).
-#     - pfpr: PfPR2-10 (2026-08 release). The raster carries pixel-level 95% credible bounds (LCI,
-#       UCI). lower/upper are the weighted regional mean of those bounds. That treats pixel errors as
-#       perfectly correlated, so it is a wide, conservative model interval.
-#     - ft: effective treatment (2026-08 release). A single band, no uncertainty product, so
-#       lower/upper are NA. The surface is constant within Uganda (national series, no regional
-#       signal), so regional ft differences come only from the surveys.
-#     For both, spatial_p10/spatial_p90 give the weighted 10th-90th percentile of pixel estimates
-#     inside the region. That is spatial variation, NOT an uncertainty interval; it shows how
-#     heterogeneous a region is.
-#
-# Output: data/processed/uganda_region_inputs.{rds,csv}, figures/uganda_region_inputs.png
+# Output: data/processed/uganda_region_inputs.{rds,csv} (consensus), uganda_region_sources.csv (per source),
+# figures/uganda_region_inputs.png
 
 library(dplyr)
 library(tidyr)
@@ -131,30 +118,34 @@ ft_r <- pick_band(map_stack("Interventions__202608_Global_Antimalarial_Effective
 # the ft grid is offset from the PfPR grid by ~1e-5 degrees: snap it to the PfPR grid
 ft_r <- terra::resample(ft_r, pfpr_r, method = "near")
 
-# Pixel weights: population density by year from the site file (district population / area)
+# Site file (UGA, admin level 1 districts), fetched once: population weights and district estimates.
+# Cached locally so reruns are fast; the packit login uses the gh token (never printed).
+site_cache <- file.path(tempdir(), "uga_site.rds")
+if (file.exists(site_cache)) {
+  s <- readRDS(site_cache)
+} else {
+  gh <- system("gh auth token", intern = TRUE)
+  tok <- httr2::request("https://malariaverse-sitefiles.packit.dide.ic.ac.uk/api/auth/login/api") |>
+    httr2::req_body_json(list(token = gh)) |> httr2::req_perform() |> httr2::resp_body_json()
+  Sys.setenv(GITHUB_TOKEN = tok$token)
+  s <- site::fetch_site(id = "20260612-145546-5b46ad30")
+  saveRDS(s, site_cache)
+}
+shp <- st_make_valid(s$shape$level_1)
+pop <- s$population$population_total |>
+  group_by(name_1, urban_rural, year) |> summarise(par = sum(par), .groups = "drop")
+
+# Pixel weights: population density by year (district population / area)
 pop_weights <- function(template) {
-  tryCatch({
-    gh <- system("gh auth token", intern = TRUE)
-    tok <- httr2::request("https://malariaverse-sitefiles.packit.dide.ic.ac.uk/api/auth/login/api") |>
-      httr2::req_body_json(list(token = gh)) |> httr2::req_perform() |> httr2::resp_body_json()
-    Sys.setenv(GITHUB_TOKEN = tok$token)
-    s <- site::fetch_site(id = "20260612-145546-5b46ad30") # UGA, admin level 1 (districts)
-    shp <- st_make_valid(s$shape$level_1)
-    pop <- s$population$population_total |>
-      group_by(name_1, year) |> summarise(par = sum(par), .groups = "drop")
-    shp$area_km2 <- as.numeric(st_area(shp)) / 1e6
-    layers <- lapply(years, function(y) {
-      d <- pop |> filter(year == pop$year[which.min(abs(pop$year - y))]) # nearest year if out of range
-      v <- vect(left_join(shp, d, by = "name_1") |> mutate(dens = par / area_km2))
-      rasterize(v, template[[1]], field = "dens")
-    })
-    out <- rast(layers); names(out) <- years
-    list(r = out, weights = "population density (site file)")
-  }, error = function(e) {
-    message("Population weights unavailable (", conditionMessage(e), "); using area weights")
-    ones <- rep(template[[1]] * 0 + 1, length(years)); names(ones) <- years
-    list(r = ones, weights = "area (population unavailable)")
+  pop_d <- pop |> group_by(name_1, year) |> summarise(par = sum(par), .groups = "drop")
+  shp$area_km2 <- as.numeric(st_area(shp)) / 1e6
+  layers <- lapply(years, function(y) {
+    d <- pop_d |> filter(year == pop_d$year[which.min(abs(pop_d$year - y))]) # nearest year if out of range
+    v <- vect(left_join(shp, d, by = "name_1") |> mutate(dens = par / area_km2))
+    rasterize(v, template[[1]], field = "dens")
   })
+  out <- rast(layers); names(out) <- years
+  list(r = out, weights = "population density (site file)")
 }
 pw <- pop_weights(pfpr_r)
 
@@ -185,49 +176,138 @@ summarise_map <- function(r, variable, lci = NULL, uci = NULL) {
 map_est <- bind_rows(summarise_map(pfpr_r, "pfpr", pfpr_lci, pfpr_uci),
                      summarise_map(ft_r, "ft")) |>
   mutate(
-    survey_id = NA_character_,
+    source = "MAP", survey_id = NA_character_,
     interval_type = if_else(
       variable == "pfpr",
       "MAP pixel 95% credible bounds, regional weighted mean (pixel errors assumed perfectly correlated, conservative)",
-      "none (MAP publishes no ft uncertainty)"),
-    is_uncertainty = variable == "pfpr",
-    source = "MAP raster (2026-08 release)",
-    weights = pw$weights
+      "none (MAP publishes no ft uncertainty)")
   )
 
-# 4. Combine: one row per region x year x variable x source, NA where a source has no value ----
-inputs <- bind_rows(dhs, map_est) |>
-  select(region, year, variable, source, survey_id, estimate, lower, upper,
-         spatial_p10, spatial_p90, interval_type, is_uncertainty, n, weights) |>
-  complete(region, year = years, nesting(variable, source)) |>
-  arrange(region, variable, source, year)
+# 4. Site-file district estimates, rasterised per year and aggregated with the same weights ----
+# pfpr2_10 and tx_cov (effective treatment) are district x urban/rural x year; combine urban/rural by population.
+site_dist <- s$prevalence |> select(name_1, urban_rural, year, pfpr2_10 = pfpr) |>
+  full_join(s$interventions$treatment$implementation |>
+              group_by(name_1, urban_rural, year) |> summarise(tx_cov = mean(tx_cov), .groups = "drop"),
+            by = c("name_1", "urban_rural", "year")) |>
+  left_join(pop, by = c("name_1", "urban_rural", "year")) |>
+  group_by(name_1, year) |>
+  summarise(across(c(pfpr2_10, tx_cov), ~ weighted.mean(.x, par, na.rm = TRUE)), .groups = "drop")
+site_raster <- function(field) {
+  layers <- lapply(years, function(y) {
+    v <- vect(left_join(shp, filter(site_dist, year == y), by = "name_1"))
+    rasterize(v, pfpr_r[[1]], field = field)
+  })
+  out <- rast(layers); names(out) <- years
+  out
+}
+site_est <- bind_rows(summarise_map(site_raster("pfpr2_10"), "pfpr"),
+                      summarise_map(site_raster("tx_cov"), "ft")) |>
+  mutate(source = "Site file", survey_id = NA_character_, lower = NA_real_, upper = NA_real_,
+         interval_type = "none (site file gives a point estimate)")
+
+# 5. Consensus: pool site and MAP only ----
+pooled <- bind_rows(map_est, site_est) |> filter(!is.na(estimate)) |>
+  mutate(lo = coalesce(lower, estimate), hi = coalesce(upper, estimate))
+consensus <- pooled |>
+  group_by(region, year, variable) |>
+  summarise(est = mean(estimate), lower = min(lo), upper = max(hi), n_sources = n(),
+            sources = paste(sort(source), collapse = ", "), .groups = "drop") |>
+  rename(estimate = est)
+grid <- expand_grid(region = regions$region, year = years)
+consensus_wide <- grid |>
+  left_join(
+    consensus |> pivot_wider(names_from = variable, values_from = c(estimate, lower, upper, n_sources, sources),
+                             names_glue = "{variable}_{.value}"),
+    by = c("region", "year")) |>
+  rename(pfpr = pfpr_estimate, ft = ft_estimate) |>
+  select(region, year, pfpr, pfpr_lower, pfpr_upper, pfpr_n_sources, pfpr_sources,
+         ft, ft_lower, ft_upper, ft_n_sources, ft_sources)
+
+# 6. Kelch13 selection coefficients, sentinel district -> region containing it ----
+paper_csv <- tempfile(fileext = ".csv")
+download.file("https://raw.githubusercontent.com/bailey-lab/selmar/HEAD/analysis/figures/Figure3_selection_coefficient/Uganda/Uganda_selection_ceof_freq.csv",
+              paper_csv, quiet = TRUE)
+markers <- c("469Y", "675V", "K13", "469F", "441L") # K13 = all k13 mutations combined
+sel <- read.csv(paper_csv) |>
+  transmute(district = trimws(District), marker = trimws(mutation),
+            estimate, lower = conf.low, upper = conf.high) |>
+  filter(district != "Uganda", marker %in% markers)
+# Sentinel district -> region, from a spatial join of district centroids onto the region polygons.
+# Held as a table so the script needs no district shapefile. Rukiga was split from Kabale and sits
+# in the same region. Kampala and South Buganda have no sentinel district, so their coefficients are NA.
+dist_region <- tribble(
+  ~district,  ~region,
+  "Jinja",    "East Central",
+  "Tororo",   "Eastern",
+  "Kaabong",  "Karamoja",
+  "Katakwi",  "Karamoja",
+  "Mubende",  "North Buganda",
+  "Agago",    "Northern",
+  "Kole",     "Northern",
+  "Lamwo",    "Northern",
+  "Kanungu",  "South West",
+  "Rukiga",   "South West",
+  "Arua",     "West Nile",
+  "Koboko",   "West Nile",
+  "Hoima",    "Western",
+  "Kasese",   "Western"
+)
+stopifnot(setequal(dist_region$district, unique(sel$district)),
+          all(dist_region$region %in% regions$region))
+# Several districts in one region: average the coefficients (and bounds) across them
+sel_region <- sel |> left_join(dist_region, by = "district") |>
+  group_by(region, marker) |>
+  summarise(estimate = mean(estimate), lower = mean(lower), upper = mean(upper), .groups = "drop") |>
+  pivot_wider(names_from = marker, values_from = c(estimate, lower, upper), names_glue = "sel_{marker}_{.value}") |>
+  select(region, all_of(as.vector(t(outer(paste0("sel_", markers), c("_estimate", "_lower", "_upper"), paste0)))))
+sel_region <- regions |> st_drop_geometry() |> left_join(sel_region, by = "region") |>
+  left_join(dist_region |> group_by(region) |> summarise(sel_districts = paste(sort(district), collapse = ", ")),
+            by = "region")
+
+inputs <- consensus_wide |> left_join(sel_region, by = "region") |> arrange(region, year)
+stopifnot(nrow(inputs) == 10 * length(years), !anyDuplicated(inputs[c("region", "year")]))
+
+# 7. Per-source observations (for the plot) ----
+sources <- bind_rows(
+  dhs |> mutate(source = "DHS/MIS", role = "observation only (different quantity, not pooled)"),
+  map_est |> mutate(role = "pooled"),
+  site_est |> mutate(role = "pooled")
+) |>
+  select(region, year, variable, source, role, estimate, lower, upper, spatial_p10, spatial_p90,
+         interval_type, survey_id, n) |>
+  arrange(variable, region, source, year)
 
 dir.create(here::here("data", "processed"), showWarnings = FALSE, recursive = TRUE)
 saveRDS(inputs, here::here("data", "processed", "uganda_region_inputs.rds"))
 write.csv(inputs, here::here("data", "processed", "uganda_region_inputs.csv"), row.names = FALSE)
+write.csv(sources, here::here("data", "processed", "uganda_region_sources.csv"), row.names = FALSE)
 
-cat("rows:", nrow(inputs), " with estimate:", sum(!is.na(inputs$estimate)), "\n")
-print(inputs |> filter(!is.na(estimate)) |> group_by(variable, source) |>
-        summarise(years = paste(sort(unique(year)), collapse = ","), .groups = "drop"))
+cat("rows:", nrow(inputs), " pfpr consensus:", sum(!is.na(inputs$pfpr)), " ft consensus:", sum(!is.na(inputs$ft)),
+    " pfpr one source:", sum(inputs$pfpr_n_sources == 1, na.rm = TRUE),
+    " ft one source:", sum(inputs$ft_n_sources == 1, na.rm = TRUE), "\n")
 
-# 5. Figure ----
+# 8. Figure ----
 lab <- c(pfpr = "Prevalence", ft = "Effective treatment (ft)")
-plot_df <- inputs |> filter(!is.na(estimate)) |>
-  mutate(variable = factor(lab[variable], levels = lab))
-p <- ggplot(plot_df, aes(year, estimate, colour = source, fill = source)) +
-  geom_ribbon(data = filter(plot_df, !is.na(spatial_p10)), aes(ymin = spatial_p10, ymax = spatial_p90),
-              alpha = 0.12, colour = NA) +
-  geom_ribbon(data = filter(plot_df, grepl("MAP", source), !is.na(lower)), aes(ymin = lower, ymax = upper),
-              alpha = 0.3, colour = NA) +
-  geom_line(data = filter(plot_df, grepl("MAP", source))) +
-  geom_pointrange(data = filter(plot_df, grepl("DHS", source)), aes(ymin = lower, ymax = upper),
-                  size = 0.3) +
+cols <- c(Consensus = "black", "Site file" = "#1b9e77", MAP = "#d95f02", "DHS/MIS" = "#7570b3")
+cons_long <- consensus |> mutate(source = "Consensus")
+plot_src <- sources |> filter(!is.na(estimate))
+fac <- function(d) mutate(d, variable = factor(lab[variable], levels = lab))
+p <- ggplot() +
+  geom_ribbon(data = fac(cons_long), aes(year, ymin = lower, ymax = upper), fill = "grey60", alpha = 0.35) +
+  geom_line(data = fac(filter(plot_src, role == "pooled")), aes(year, estimate, colour = source),
+            linewidth = 0.4, alpha = 0.7) +
+  geom_line(data = fac(cons_long), aes(year, estimate, colour = source), linewidth = 0.7) +
+  geom_pointrange(data = fac(filter(plot_src, source == "DHS/MIS")),
+                  aes(year, estimate, ymin = lower, ymax = upper, colour = source), size = 0.3) +
   facet_grid(region ~ variable, scales = "free_y") +
+  scale_colour_manual(values = cols, breaks = names(cols)) +
   scale_y_continuous(labels = scales::percent) +
-  labs(x = NULL, y = NULL, colour = NULL, fill = NULL,
-       caption = paste("MAP dark ribbon: model 95% credible interval (prevalence only). MAP pale ribbon: spatial 10th-90th percentile of pixels.",
-                       "Survey bars: 95% sampling CI (ft: binomial, no design effect).", sep = "\n")) +
+  labs(x = NULL, y = NULL, colour = NULL,
+       caption = paste("Black line and grey band: consensus (mean of site and MAP; band spans both sources' bounds and their disagreement).",
+                       "Light lines: pooled sources. DHS/MIS points (95% CI) are not pooled:",
+                       "6-59 month microscopy prevalence and ACT use among febrile children.",
+                       sep = "\n")) +
   theme_bw(base_size = 9) +
-  theme(legend.position = "top", strip.text.y = element_text(angle = 0), plot.caption = element_text(size = 6.5))
+  theme(legend.position = "top", strip.text.y = element_text(angle = 0), plot.caption = element_text(size = 6.5, hjust = 0), plot.caption.position = "plot")
 dir.create(here::here("figures"), showWarnings = FALSE)
 ggsave(here::here("figures", "uganda_region_inputs.png"), p, width = 7, height = 13, dpi = 150)
